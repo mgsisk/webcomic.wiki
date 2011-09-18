@@ -11,5 +11,5 @@ This wiki includes documentation for all of the plugins various features, includ
 - [[Themes]]
 - [[Templates]]
 - [[Widgets]]
-- [[Actions &amp; Fitlers]]
+- [[Actions and Fitlers]]
 - [[Template Tags]] (under construction)
