@@ -3,7 +3,8 @@ Retrieves a properly formatted webcomic object for the a specified post or term.
 ## Usage
 
 ```php
-get_webcomic_object( string $size, string $type[, integer $key = 0, integer $id = 0, string $format = 'html'] );
+<?php
+	get_webcomic_object( string $size, string $type[, integer $key = 0, integer $id = 0, string $format = 'html'] );
 ```
 ## size
 The size of the object. Must be one of 'full', 'large', 'medium', or 'small'.
