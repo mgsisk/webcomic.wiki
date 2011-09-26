@@ -3,7 +3,8 @@ Retrieves a properly formatted webcomic object.
 ## Usage
 
 ```php
-get_the_webcomic_object( string $size[, string $link = '', string $taxonomy = '', mixed $terms = 0, integer $key = 0, integer $id = 0] );
+<?php
+	get_the_webcomic_object( string $size[, string $link = '', string $taxonomy = '', mixed $terms = 0, integer $key = 0, integer $id = 0] );
 ```
 
 ### size
