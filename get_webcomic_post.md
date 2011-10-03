@@ -5,7 +5,7 @@ Since WordPress [doesn't have a get_post filter](http://core.trac.wordpress.org/
 ## Usage
 ```php
 <?php
-	get_webcomic_post( integer $id );
+get_webcomic_post( integer $id );
 ```
 
 ## Parameters
