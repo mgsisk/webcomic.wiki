@@ -4,7 +4,7 @@ Retrieves a properly formatted webcomic object for the a specified post or term.
 
 ```php
 <?php
-	get_webcomic_object( string $size, string $type[, integer $key = 0, integer $id = 0, string $format = 'html'] );
+get_webcomic_object( string $size, string $type[, integer $key = 0, integer $id = 0, string $format = 'html'] );
 ```
 ## Parameters
 
