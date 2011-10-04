@@ -22,4 +22,4 @@ The webcomic post ID that the link will be related to.
 
 ## Return
 
-A link to bookmark the specified webcomic post, like <a href="#">Bookmark Webcomic</a>.
+A link to bookmark the specified webcomic post, like <a href="#">Bookmark</a>.
