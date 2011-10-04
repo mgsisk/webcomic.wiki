@@ -32,3 +32,9 @@ Webcomic extends the vast array of core template tags found in WordPress with a 
 - [[webcomic_verify]]
 - [[webcomic_verify_form]]
 - [[webcomic_verify_age]]
+
+## Donations
+
+- [[the_webcomic_donation_amount]]
+- [[webcomic_donation_fields]]
+- [[webcomic_donation_form]]
