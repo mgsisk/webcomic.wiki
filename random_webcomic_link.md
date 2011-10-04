@@ -1,4 +1,4 @@
-Displays a properly-formatted link to a randomly-selected webcomic post.
+Displays a properly formatted link to a randomly selected webcomic post.
 
 ## Usage
 
@@ -18,10 +18,10 @@ The format of the returned link. Should contain the `%link` token, which will be
 What to display for the link text. May contain the `%label` (default), `%title`, `%date`, `%thumb-small-#`, `%thumb-medium-#`, `%thumb-large-#`, and `%thumb-full-#` tokens.
 
 ### taxonomy
-The kind of term to limit the randomly-chosen comic to. If provided, must be one of `webcomic_collection`, `webcomic_storyline`, or `webcomic_character`.
+The kind of term to limit the randomly selected comic to. If provided, must be one of `webcomic_collection`, `webcomic_storyline`, or `webcomic_character`.
 
 ### terms
-A term ID or array of term ID's the randomly-chosen comic must belong to. Required if a `$taxonomy` is specified.
+A term ID or array of term ID's the randomly selected comic must belong to. Required if a `$taxonomy` is specified.
 
 ### id
 The webcomic post ID that the link will be related to.
