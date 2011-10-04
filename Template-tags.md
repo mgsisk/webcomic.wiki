@@ -26,3 +26,9 @@ Webcomic extends the vast array of core template tags found in WordPress with a 
 - [[bookmark_webcomic_link]]
 - [[return_webcomic_link]]
 - [[remove_webcomic_link]]
+
+## Verification
+
+- [[webcomic_verify]]
+- [[webcomic_verify_form]]
+- [[webcomic_verify_age]]
