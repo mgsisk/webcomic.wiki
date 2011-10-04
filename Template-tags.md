@@ -4,6 +4,8 @@ Webcomic extends the vast array of core template tags found in WordPress with a 
 - [[get_webcomic_post]]
 - [[get_webcomic_object]]
 - [[the_webcomic_object]]
+- [[get_webcomic_embed]]
+- [[the_webcomic_embed]]
 
 ## Navigation
 - [[random_webcomic_url]]
