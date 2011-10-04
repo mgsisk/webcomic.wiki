@@ -1,4 +1,4 @@
-Displays a properly-formatted link to the chronologically-first webcomic post.
+Displays a properly formatted link to the chronologically-first webcomic post.
 
 ## Usage
 
