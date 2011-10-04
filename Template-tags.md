@@ -38,3 +38,13 @@ Webcomic extends the vast array of core template tags found in WordPress with a 
 - [[the_webcomic_donation_amount]]
 - [[webcomic_donation_fields]]
 - [[webcomic_donation_form]]
+
+## Purchasing
+
+- [[webcomic_prints_open]]
+- [[get_purchase_webcomic_cost]]
+- [[the_purchase_webcomic_cost]]
+- [[get_purchase_webcomic_adjustment]]
+- [[the_purchase_webcomic_adjustment]]
+- [[purchase_webcomic_fields]]
+- [[purchase_webcomic_form]]
