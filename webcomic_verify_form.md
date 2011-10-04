@@ -4,7 +4,7 @@ Returns a properly-formatted Webcomic age verification form.
 
 ```php
 <?php
-webcomic_verify_form( [ $label = '' ] );
+webcomic_verify_form( [ string $label = '' ] );
 ```
 
 ## Parameters
