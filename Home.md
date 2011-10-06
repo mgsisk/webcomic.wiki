@@ -13,3 +13,4 @@ This wiki includes documentation for all of the plugins various features, includ
 - [[Widgets]]
 - [[Actions and Filters]]
 - [[Template Tags]] (under construction)
+- [[Shortcodes]] (under construction)
