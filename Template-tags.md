@@ -36,3 +36,15 @@ Webcomic extends the vast array of core template tags found in WordPress with a 
 - [[the_purchase_webcomic_adjustment]]
 - [[purchase_webcomic_fields]]
 - [[purchase_webcomic_form]]
+
+## Transcripts
+
+- [[webcomic_transcripts_template]]
+- [[have_webcomic_transcripts]]
+- [[list_webcomic_transcripts]]
+- [[webcomic_transcripts_open]]
+- [[webcomic_transcribe_form]]
+- [[webcomic_transcribe_form_fields]]
+- [[webcomic_transcribe_form_languages]]
+- [[webcomic_transcript_info]]
+- [[webcomic_transcript_class]]
