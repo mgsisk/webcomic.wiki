@@ -8,7 +8,7 @@ Webcomic extends the vast array of core template tags found in WordPress with a 
 - [[the_webcomic_embed]]
 
 ## Navigation
-- [[first/previous/next/last/random_webcomic_url|the_webcomic_url]]
+- [[first/previous/next/last/random_webcomic_url|first_webcomic_url,-previous_webcomic_url,-next_webcomic_url,-last_webcomic_url,-random_webcomic_url]]
 - [[first_webcomic_url]]
 - [[last_webcomic_url]]
 - [[previous_webcomic_url]]
