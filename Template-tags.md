@@ -14,7 +14,7 @@ Webcomic extends the vast array of core template tags found in WordPress with a 
 - [[previous_webcomic_url]]
 - [[next_webcomic_url]]
 - [[purchase_webcomic_url]]
-- [[bookmark/return/remove_webcomic_url|bookmark_webcomic_url]]
+- [[bookmark/return/remove_webcomic_url|bookmark_webcomic_url,-return_webcomic_url,-remove_webcomic_url]]
 - [[first/previous/next/last/random_webcomic_link|the_webcomic_link]]
 - [[first_webcomic_link]]
 - [[last_webcomic_link]]
