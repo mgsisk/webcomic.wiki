@@ -3,6 +3,7 @@ Retrieves the URL to the chronologically-first, previous, next, or last webcomic
 ## Usage
 
 ```php
+<?php
 first_webcomic_url( [ string $taxonomy = '', mixed $terms = 0, integer $id = 0, boolean $global = false ] );
 previous_webcomic_url( [ string $taxonomy = '', mixed $terms = 0, integer $id = 0, boolean $global = false ] );
 next_webcomic_url( [ string $taxonomy = '', mixed $terms = 0, integer $id = 0, boolean $global = false ] );
