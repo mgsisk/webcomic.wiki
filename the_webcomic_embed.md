@@ -1,1 +1,0 @@
-This template tag is functionally equivalent to [[get_webcomic_embed]], except it displays the shareable embed code in an HTML `<input>` field.
