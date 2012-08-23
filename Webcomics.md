@@ -36,12 +36,12 @@ Note that you don't have to *insert* images into a webcomic post; Webcomic autom
 
 ### Webcomic Commerce
 
-[[-/img/commerce-field.png|align=center]]
+<center>[[-/img/commerce-field.png]]</center>
 
 Just below the main post editor you'll see the **Webcomic Commerce** [post field](//codex.wordpress.org/Writing_Posts#Descriptions_of_Post_Fields). From here you can change wether prints should be sold for the webcomic, adjust the domestic, international, and original print prices and shipping costs for the webcomic, and change the original, traditional-media print availability for the webcomic. Price and shipping adjustments are made as a percentage of the [[base collection price|Commerce Settings]]. To reduce the cost, just enter a negative value (like -50). The **Totals** will automatically update to show how the change would affect the final price of the webcomic print, but nothing will be saved until you save the webcomic.
 
 ### Webcomic Transcripts
 
-[[-/img/transcripts-field.png|align=center]]
+<center>[[-/img/transcripts-field.png]]</center>
 
 Below the Webcomic Commerce post field should be the **Webcomic Transcripts** post field. From here you can enable or disable user transcription for the webcomic, as well as see any transcripts that have been submitted for the webcomic. Clicking a transcript title will take you to the [[edit transcript page|Transcripts]].

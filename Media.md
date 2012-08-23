@@ -26,7 +26,7 @@ If you take a look at the **Bulk Actions** dropdown you may notice a distinct *l
 
 ## Webcomic Generator
 
-[[-/img/webcomic-generator.png|align=center]]
+<center>[[-/img/webcomic-generator.png]]</center>
 
 The Webcomic Generator (found on the **Media > Webcomic Generator** administrative page) is useful if you have a large backlog of comics to publish. On the right side of the page will be a list of unattached images, sorted oldest to newest based on when the images were uploaded to the Media Library. If no unattached images can be found the list will be empty. Otherwise, check the box next to each image you'd like to generate a post for.
 

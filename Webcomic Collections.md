@@ -22,7 +22,7 @@ Selecting **Delete Permanently** does *exactly what it says*: everything related
 
 Webcomic has only [[a handful of global settings to play with|Configuring]], but each collection has a wide array of settings that allow you to customize everything from the collection name to how much to charge for domestically-purchased webcomic prints. Customizing these settings is entirely optional, but you may want to take a look at them to get a feel for some of the features Webcomic provides. You can find the settings page for an individual collection within it's administrative menu item. For example, the settings for the very first **Untitled Webcomic** collection are found on the **Untitled Webcomic > Settings** page.
 
-[[-/img/collection-settings.png|align=center]]
+<center>[[-/img/collection-settings.png]]</center>
 
 To keep things manageable collection settings are split into collapsable sections based on what they relate to:
 

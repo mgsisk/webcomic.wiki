@@ -18,13 +18,13 @@ You can add a new webcomic to a collection by clicking the **Add New** link on t
 
 ### Parent Webcomic
 
-[[-/img/parent-webcomic-field.png|align=center]]
+<center>[[-/img/parent-webcomic-field.png]]</center>
 
 Just below the main post editor you'll see the **Parent Webcomic** [post field](//codex.wordpress.org/Writing_Posts#Descriptions_of_Post_Fields). From here you can change what [[webcomic post|Webcomics]] the transcript is associated with, selecting the [[collection|Webcomic Collections]] and then the webcomic from their respective dropdown menus. If the selected webcomic has any attached imagery it will be displayed here as well so you can easily reference the comic while writing or editing a transcript. You can also toggle whether readers can transcribe the parent webcomic directly from here; just check or uncheck **Allow transcribing** and save the transcript to update the parent webcomic.
 
 ### Transcript Authors
 
-[[-/img/transcript-authors-field.png|align=center]]
+<center>[[-/img/transcript-authors-field.png]]</center>
 
 WordPress only supports one author per a post, but if you're [[allowing readers to submit transcripts|Transcript Settings]] you may end up with a transcript that has multiple authors. These authors will be recorded in the **Transcript Authors** post field, including the Name and Email address provided by the author, his or her personal URL, IP address, and the Date and time when the transcript was submitted. Additional authors can be added by clicking **Add Author** and filling in the author's information (only a Name is required). Existing authors can be deleted by checking the box next to the author and saving the transcript.
 
