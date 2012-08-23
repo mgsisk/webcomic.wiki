@@ -94,7 +94,7 @@ These template tags are useful for displaying [[print and donation|Commerce Sett
 
 ## Transcript Tags
 
-These template tags are useful for display [[transcript|Transcripts]] information.
+These template tags are useful for displaying [[transcript|Transcripts]] information.
 
 - [[webcomic_transcripts_template]]
 - [[webcomic_transcripts_link]]
