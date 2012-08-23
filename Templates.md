@@ -6,7 +6,7 @@ Webcomic utilizes a number of unique [templates](//codex.wordpress.org/Templates
 feed-{$collectionID}.php || feed.php
 ```
 
-Handles the display of webcomic previews in site feeds when feed integration is enabled. Content must be assigned to the `$prepend` or `$append` variables to display additional content above or below the normal post content (direct output may cause errors). A `$feed_size` variable is available that hold the selected feed preview size for the current collection.   
+Handles the display of webcomic previews in site feeds when feed integration is enabled. Content must be assigned to the `$prepend` or `$append` variables to display additional content above or below the normal post content (direct output may cause errors). An `$attachments` array is available that contains Webcomic-recognized WordPress media objects, and a `$feed_size` variable is available that holds the selected feed preview size for the current collection.   
 
 If no feed template can be found Webcomic will use the bundled template found at [`-/php/integrate/feed.php`](//github.com/mgsisk/webcomic/blob/master/-/php/integrate/feed.php).
 
