@@ -1,4 +1,4 @@
-Webcomic utilizes a number of unique [templates](//codex.wordpress.org/Templates) for certain features, allowing you to customize the display of webcomic prints, restricted access messages, webcomic transcripts, and more. These custom templates must be named appropriately and placed in a `webcomic` directory inside of the current theme directory (either the active theme or the theme you've selected for a given collection).
+Webcomic utilizes a number of unique [templates](//codex.wordpress.org/Templates) for certain features, allowing you to customize the display of webcomic prints, restricted access messages, webcomic transcripts, and more. These custom templates must be named appropriately and placed in a `webcomic` directory inside of the current theme directory (either the active theme or the theme you've selected for a given collection). Note that the integrate templates aren't necessary for [[Webcomic-ready themes|Themes]], but are useful if you'd like to customize how Webcomic displays various features when using [[integrate|Configuring]] with non-Webcomic themes.
 
 ## Feeds
 
