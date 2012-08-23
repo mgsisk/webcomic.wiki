@@ -16,6 +16,7 @@
 	- [[Media]]
 	- [[Storylines]]
 	- [[Characters]]
+	- [[Pages]]
 	- [[Transcripts]]
 	- [[Commerce]]
 - **[[Advanced Topics]]**

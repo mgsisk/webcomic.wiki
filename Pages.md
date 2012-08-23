@@ -1,5 +1,5 @@
-Webcomic doesn't really do anything with [WordPress Pages](//codex.wordpress.org/Pages), but you might have a page&mdash;an about page, for example, or a store page&mdash;that's related to a specific [[collection|Webcomic Collections]]. If you do, it can be useful to let Webcomic know what collection the page is supposed to belong to so things like [[a collection-specific theme]] work with the page. This is where the **Webcomic Collection** post field comes in.
+Webcomic doesn't really do anything with [WordPress Pages](//codex.wordpress.org/Pages), but you might have a page&mdash;an about page, for example, or a store page&mdash;that's related to a specific [[collection|Webcomic Collections]]. If you do, it can be useful to let Webcomic know what collection the page is supposed to belong to so things like [[a collection-specific theme|General Settings]] work with the page. This is where the **Webcomic Collection** post field comes in.
 
-[[-/img/media-field.png|align=right|float]]
+[[-/img/collections-field.png|align=right|float]]
 
 The Webcomic Collection post field shows up in the right sidebar on the Add New Page and Edit Page administrative screens. Just select the collection the page belongs to from the dropdown, update the page, and Webcomic takes care of the rest. You can also change the collection one or more pages belong to from the All Pages administrative screen using either the Quick Edit or Bulk Editing options.
