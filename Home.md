@@ -2,7 +2,7 @@
 > 
 > -Ralph Waldo Emerson
 
-[[-/img/splash.png|align=left]]
+<center>[[-/img/splash.png]]</center>
 
 The Webcomic project began on a lark in 2008 when I was asked to help customize an existing WordPress-powered comic. *No problem,* I thought. *How hard can it be?*
 

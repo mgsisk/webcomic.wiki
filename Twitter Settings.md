@@ -1,6 +1,6 @@
 These settings allow you to connect a Twitter account with the [[collection|Webcomic Collections]] via a *Twitter Application*. Anytime a new webcomic is published in the collection a status update will be made to the account you authorize in the format you specify using your Twitter Application.
 
-[[-/img/twitter-settings1.png|align=center]]
+<center>[[-/img/twitter-settings1.png]]</center>
 
 ## Creating Your Twitter Application
 
@@ -8,7 +8,7 @@ Visit [Twitter Developers](//dev.twitter.com/apps/new) to create a new Twitter A
 
 Once created, go to the *Settings* tab for your Twitter Application and ensure that *Read and Write* is selected for *Application Type*. Then return to the **Details** tab and copy the **Consumer Key** and **Consumer Secret** values into their respective fields on the collection settings administrative page. If the keys are entered correctly a **Sign in with Twitter** option will appear in the **Authorized Account** area on the collection settings administrative page.
 
-[[-/img/twitter-settings2.png|align=center]]
+<center>[[-/img/twitter-settings2.png]]</center>
 
 Clicking the **Sign in with Twitter** link will direct you to Twitter's site, where you'll need to authorize your Twitter Application to tweet to your Twitter account. Once authorized you can return to the collection settings administrative page. Webcomic will display the Twitter username that has been linked to the collection in the **Authorized Account** section. You can revoke this authorization at anytime from your Twitter settings, or simply remove the **Consumer Key** and **Consumer Secret** settings, which will prevent Webcomic from connecting to your Twitter Application.
 

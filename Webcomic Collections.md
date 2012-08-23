@@ -4,7 +4,7 @@ Now that you're [[up|Getting Started]] [[and|Installing]] [[running|Configuring]
 
 Webcomic automatically creates your first collection during installation, **Untitled Webcomic**, which you should see in the administrative sidebar just below the **Comments** link. You can create more collections from the **Settings > Webcomic** administrative page. Just below the global settings is the **Collections** table where you can see all of the collections on your site along with webcomic, storyline, and character totals for each.
 
-[[-/img/webcomic-collections.png|align=center]]
+<center>[[-/img/webcomic-collections.png]]</center>
 
 ## Adding Collections
 

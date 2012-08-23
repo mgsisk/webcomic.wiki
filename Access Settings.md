@@ -1,6 +1,6 @@
 These settings control who can view pages related to a [[collection|Webcomic Collections]].
 
-[[-/img/access-settings.png|align=center]]
+<center>[[-/img/access-settings.png]]</center>
 
 ## Age
 

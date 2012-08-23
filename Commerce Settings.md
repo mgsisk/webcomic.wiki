@@ -1,6 +1,6 @@
 These settings allow you to accept print purchases and donations via [PayPal](//paypal.com). For Webcomic's purposes, **domestic** refers to the country you are selling prints and/or accepting donations from.
 
-[[-/img/commerce-settings.png|align=center]]
+<center>[[-/img/commerce-settings.png]]</center>
 
 ## Business Email
 

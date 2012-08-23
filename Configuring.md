@@ -1,6 +1,6 @@
 Now that you've [[installed WordPress|Getting Started]] and [[Webcomic|Installing]] you can dive right and start publishing your comics. You may, however, want to tweak a few settings before diving too far into the deep end. Most Webcomic settings are [[collection-specific|Webcomic Collections]], but a handful of global settings can be found on the **Settings > Webcomic** administrative page. The settings on this page affect *all* your webcomics.
 
-[[-/img/configuring.png|align=center]]
+<center>[[-/img/configuring.png]]</center>
 
 ## Integrate
 

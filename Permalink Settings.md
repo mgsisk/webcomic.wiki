@@ -1,6 +1,6 @@
 These settings affect the URL structure of the [[collection|Webcomic Collections]] **archive**, **webcomics**, **storylines**, and **characters**.
 
-[[-/img/permalink-settings.png|align=center]]
+<center>[[-/img/permalink-settings.png]]</center>
 
 To the right of each input is an example URL that will update when the slug options are changed. The slug for single webcomics may accept a number of tags, including:
 

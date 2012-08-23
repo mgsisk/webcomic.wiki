@@ -4,7 +4,7 @@ Widgets are a useful WordPress feature that lets you add bits of functionality t
 
 Displays a [[dynamically navigable webcomic|Dynamic Navigation]]. Using this widget requires that [[dynamic navigation|Configuring]] be enabled.
 
-[[-/img/widget-dynamic-webcomic.png|align=center]]
+<center>[[-/img/widget-dynamic-webcomic.png]]</center>
 
 - **Title** - A title to display with the widget.
 - **Collection** - The collections to display webcomics from. *Any Collection* will use whatever Webcomic has determined is the current collection (which may be *none* in ambiguous situations, like on the site homepage).
@@ -14,7 +14,7 @@ Displays a [[dynamically navigable webcomic|Dynamic Navigation]]. Using this wid
 
 Displays a list of recently published webcomics from the selected collection. Checking **Show webcomic previews** will display small image previews of each webcomic in the list.
 
-[[-/img/widget-recent-webcomics.png|align=center]]
+<center>[[-/img/widget-recent-webcomics.png]]</center>
 
 - **Title** - A title to display with the widget.
 - **Collection** - The collections to list webcomics from. *Any Collection* will use whatever Webcomic has determined is the current collection (which may be *none* in ambiguous situations, like on the site homepage).
@@ -25,7 +25,7 @@ Displays a list of recently published webcomics from the selected collection. Ch
 
 Displays a link to the first, last, or a random webcomic in the selected collection.
 
-[[-/img/widget-webcomic-link.png|align=center]]
+<center>[[-/img/widget-webcomic-link.png]]</center>
 
 - **Title** - A title to display with the widget.
 - **Target** - What webcomic the link should point to in the collection, either *first* (chronologically), *last* (chronologically), or a *random* webcomic.
@@ -36,7 +36,7 @@ Displays a link to the first, last, or a random webcomic in the selected collect
 
 Displays a [[donation form|webcomic_donation_form]] readers can use to donate money via Paypal. Using this widget requires that at least one of your collections have a valid [[business email|Commerce Settings]].
 
-[[-/img/widget-webcomic-donation.png|align=center]]
+<center>[[-/img/widget-webcomic-donation.png]]</center>
 
 - **Title** - A title to display with the widget.
 - **Label** - Text to display on the donation button.
@@ -46,7 +46,7 @@ Displays a [[donation form|webcomic_donation_form]] readers can use to donate mo
 
 Displays a [[list|webcomic_list_collections]], [[dropdown|webcomic_dropdown_storylines]], or [[cloud|webcomic_collection_cloud]] of Webcomic collections. This is useful if you'd like to display an archive of all the webcomics on your site.
 
-[[-/img/widget-webcomic-collections.png|align=center]]
+<center>[[-/img/widget-webcomic-collections.png]]</center>
 
 - **Title** - A title to display with the widget.
 - **Format** - How to display the collections: as a list, dropdown, or cloud.
@@ -60,7 +60,7 @@ Displays a [[list|webcomic_list_collections]], [[dropdown|webcomic_dropdown_stor
 
 Displays a [[list|webcomic_list_storylines]], [[dropdown|webcomic_dropdown_storylines]], or [[cloud|webcomic_storyline_cloud]] of Webcomic storylines from the selected collection. This is useful if you'd like to display an archive of webcomics organized by storylines.
 
-[[-/img/widget-webcomic-storylines.png|align=center]]
+<center>[[-/img/widget-webcomic-storylines.png]]</center>
 
 - **Title** - A title to display with the widget.
 - **Format** - How to display the storylines: as a list, dropdown, or cloud.
@@ -75,7 +75,7 @@ Displays a [[list|webcomic_list_storylines]], [[dropdown|webcomic_dropdown_story
 
 Displays a [[list|webcomic_list_characters]], [[dropdown|webcomic_dropdown_characters]], or [[cloud|webcomic_character_cloud]] of Webcomic characters from the selected collection. This is useful if you'd like to display an archive of webcomics organized by characters.
 
-[[-/img/widget-webcomic-characters.png|align=center]]
+<center>[[-/img/widget-webcomic-characters.png]]</center>
 
 - **Title** - A title to display with the widget.
 - **Format** - How to display the storylines: as a list, dropdown, or cloud.

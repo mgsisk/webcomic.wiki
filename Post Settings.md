@@ -1,6 +1,6 @@
 These settings control some of the basic features of your webcomic posts. Disabling a feature will completely remove it's associated box from the **Add New Webcomic** and **Edit Webcomic** screens.
 
-[[-/img/post-settings.png|align=center]]
+<center>[[-/img/post-settings.png]]</center>
 
 ## Content
 

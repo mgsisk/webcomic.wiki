@@ -1,6 +1,6 @@
 These settings allow you to control who can submit webcomic transcripts for webcomics in a [[collection|Webcomic Collections]]. For more information about webcomic transcripts see the [[Transcripts]] section.
 
-[[-/img/transcript-settings.png|align=center]]
+<center>[[-/img/transcript-settings.png]]</center>
 
 ## Default
 

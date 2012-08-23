@@ -2,7 +2,7 @@ Webcomic uses [WordPress' own media features](//codex.wordpress.org/Using_Images
 
 ## Additional Image Sizes
 
-[[-/img/additional-sizes.png|align=center]]
+<center>[[-/img/additional-sizes.png]]</center>
 
 You'll find the **Additional Image Sizes** section at the bottom of WordPress' **Settings > Media** administrative page. This section lists the image sizes that have been [added to your site](//codex.wordpress.org/Function_Reference/add_image_size) beyond the WordPress defaults of thumbnail, medium, and large. To add a new size, you'll fill in the following fields at the top of the list and click *Save Changes*:
 

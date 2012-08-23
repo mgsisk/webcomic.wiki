@@ -4,7 +4,7 @@ WordPress will alert you whenever Webcomic upgrades are available, and can autom
 
 I have a tendency of making drastic changes to Webcomic between major versions. Upgrading to a new major release can be tricky because of this, but the **Upgrade Webcomic** tool (found on the **Tools > Upgrade Webcomic** page) attempts to help by automating as much of the process as possible.
 
-[[-/img/upgrading.png|align=center]]
+<center>[[-/img/upgrading.png]]</center>
 
 If you're upgrading to Webcomic 4 from Webcomic 1, 2, or 3 please read the following carefully:
 

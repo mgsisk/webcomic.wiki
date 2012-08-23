@@ -1,6 +1,6 @@
 These settings allow you to change some of the basic information and features related to a [[collection|Webcomic Collections]].
 
-[[-/img/general-settings.png|align=center]]
+<center>[[-/img/general-settings.png]]</center>
 
 ## Name
 
