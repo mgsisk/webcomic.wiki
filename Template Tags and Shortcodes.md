@@ -15,6 +15,7 @@ These tags are useful when you need to get into some of the finer details of [[W
 
 Much like WordPress' own [condition tags](//codex.wordpress.org/Conditional_Tags), Webcomic's conditional tags are useful for altering what content is displayed and how that content is displayed based on various conditions.
 
+- [[webcomic]]
 - [[is_webcomic]]
 - [[is_first_webcomic]]
 - [[is_last_webcomic]]
