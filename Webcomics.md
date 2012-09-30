@@ -32,6 +32,8 @@ In the right sidebar should be the **Webcomic Media** post field, which displays
 
 Webcomic will treat any images attached to a webcomic post as part of the webcomic image, displaying them one after the other on your site. You can change the order Webcomic will display multiple images in from the Gallery tab. Just drag the images into the order you'd like and click **Save all changes**.
 
+### Special Note: Attaching vs Inserting
+
 Note that you don't have to *insert* images into a webcomic post; Webcomic automatically recognizes images attached to a post and has [[dedicated template tags and shortcodes|Template Tags and Shortcodes]] for displaying these images. Inserting your images directly into the post is not necessary and may cause images to display more than once.
 
 ### Webcomic Commerce
