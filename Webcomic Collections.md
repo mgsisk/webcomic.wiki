@@ -28,7 +28,7 @@ To keep things manageable collection settings are split into collapsable section
 
 - [[General Settings]] are what you'll probably want to customize most often. These include things like the collection name, description, poster image, and other standard features.
 - [[Transcript Settings]] are important if you'd like your readers to be able to transcribe your webcomics.
-- [[Commerce Settings]] are important if you'd like to sell prints of your webcomics using [PayPal](//paypa.com).
+- [[Commerce Settings]] are important if you'd like to sell prints of your webcomics using <a href="//paypal.com" target="_blank">PayPal</a>.
 - [[Access Settings]] are important if you'd like to restrict acceess to your webcomics based on age or user role.
 - [[Post Settings]] are important if you'd like to add or remove basic features from webcomic posts.
 - [[Permalink Settings]] are important if you'd like to customize how your webcomic URL's look.

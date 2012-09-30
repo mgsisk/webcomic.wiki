@@ -4,7 +4,7 @@ These settings allow you to connect a Twitter account with the [[collection|Webc
 
 ## Creating Your Twitter Application
 
-Visit [Twitter Developers](//dev.twitter.com/apps/new) to create a new Twitter Application. You'll need to sign in with a Twitter account (any will do; this does *not* have to be the account you plan on tweeting new webcomics to) and then fill in the required information. The optional *Callback URL* setting of your Twitter Application must be set to your site URL (you can find the correct URL in the **Help** tab on the collection settings administrative page).
+Visit <a href="//dev.twitter.com/apps/new" target="_blank">Twitter Developers</a> to create a new Twitter Application. You'll need to sign in with a Twitter account (any will do; this does *not* have to be the account you plan on tweeting new webcomics to) and then fill in the required information. The optional *Callback URL* setting of your Twitter Application must be set to your site URL (you can find the correct URL in the **Help** tab on the collection settings administrative page).
 
 Once created, go to the *Settings* tab for your Twitter Application and ensure that *Read and Write* is selected for *Application Type*. Then return to the **Details** tab and copy the **Consumer Key** and **Consumer Secret** values into their respective fields on the collection settings administrative page. If the keys are entered correctly a **Sign in with Twitter** option will appear in the **Authorized Account** area on the collection settings administrative page.
 
@@ -23,7 +23,7 @@ Once you're all linked up you can customize the **Tweet Format** used when Webco
 - **%author** - The display name used by the author that published the webcomic.
 - **%site-url** - The URL to your website.
 - **%site-name** - The name of your website.
-- **%storylines** - The names of all storylines the webcomic is a part of, converted to [hash tags](//support.twitter.com/entries/49309-what-are-hashtags-symbols).
-- **%characters** - The names of all characters appearing in the webcomic, converted to [hash tags](//support.twitter.com/entries/49309-what-are-hashtags-symbols).
-- **%collection** - The names of the collection converted to a [hash tags](//support.twitter.com/entries/49309-what-are-hashtags-symbols).
+- **%storylines** - The names of all storylines the webcomic is a part of, converted to <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>.
+- **%characters** - The names of all characters appearing in the webcomic, converted to <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>.
+- **%collection** - The names of the collection converted to a <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>.
 - **%collection-name** - The unhashed collection name.

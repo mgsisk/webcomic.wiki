@@ -1,6 +1,6 @@
 Webcomic's [[integrate|Configuring]] option can add Webcomic features to nearly any WordPress theme, but it isn't perfect. Even with [[custom integration templates|Templates]] the integrate option is relatively limited; it may not work with certain themes, and may even conflict with some plugins. And, eventually, you might want a site that's a little more personal than what the integrate option can offer.
 
-This is where *Webcomic-ready* themes come in. Webcomic-ready themes are WordPress themes specifically designed for Webcomic, making use of Webcomic's new [[templates]] and [[template tags|Template Tags and Shortcodes]] to provide (perhaps ironically) a more integrated theme than Webcomic's integrate option. A selection of Webcomic-ready themes may be found at the [official Webcomic site](//webcomic.nu).
+This is where *Webcomic-ready* themes come in. Webcomic-ready themes are WordPress themes specifically designed for Webcomic, making use of Webcomic's new [[templates]] and [[template tags|Template Tags and Shortcodes]] to provide (perhaps ironically) a more integrated theme than Webcomic's integrate option. A selection of Webcomic-ready themes may be found at the <a href="https://webcomic.nu" target="_blank">official Webcomic site</a>.
 
 ## Developing Webcomic-Ready Themes
 
@@ -19,4 +19,4 @@ If you'd like to *share* your Webcomic-ready theme&mdash;which would be really a
 
 ### Archimedes
 
-[Archimedes](//github.com/mgsisk/archimedes) is a barebones WordPress theme designed specifically to show you the basics of a Webcomic-ready theme. It's a good place to start when working on your own Webcomic-ready themes, and is provided specifically for that purpose: to give you a nearly blank canvas to build upon.
+<a href="//github.com/mgsisk/archimedes" target="_blank">Archimedes</a> is a barebones WordPress theme designed specifically to show you the basics of a Webcomic-ready theme. It's a good place to start when working on your own Webcomic-ready themes, and is provided specifically for that purpose: to give you a nearly blank canvas to build upon.
