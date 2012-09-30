@@ -16,6 +16,6 @@ I couldn’t have imagined that what started as an offhanded but sincere attempt
 
 [[-/img/author.png|align=left|float]]
 
-[Michael Sisk](//twitter.com/mgsisk) is a [creator of things](http://mgsisk.com), [mostly for the web](http://fracturedmentality.com). Lover of anime, art, design, film, Japan, music, technology, video games, and the written word, Mike spends his days working as a Web Analyst for [a midwestern university](//wmich.edu) and much of his free time [setting people on fire](//steamcommunity.com/id/mgsisk).
+<a href="//twitter.com/mgsisk" target="_blank">Michael Sisk</a> is a <a href="http://mgsisk.com"target="_blank">creator of things</a>, <a href="http://fracturedmentality.com" target="_blank">mostly for the web</a>. Lover of anime, art, design, film, Japan, music, technology, video games, and the written word, Mike spends his days working as a Web Analyst for <a href="//wmich.edu" target="_blank">a midwestern university</a> and much of his free time <a href="//steamcommunity.com/id/mgsisk" target="_blank">setting people on fire</a>.
 
-Mike [created Webcomic](//webcomic.nu) in November 2008, released it publicly the following month, and has continued to develop, support, and maintain it largely out of a misguided interest in helping others.
+Mike <a href="//webcomic.nu" target="_blank">created Webcomic</a> in November 2008, released it publicly the following month, and has continued to develop, support, and maintain it largely out of a misguided interest in helping others.
