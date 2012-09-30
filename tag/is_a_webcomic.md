@@ -27,4 +27,4 @@ if ( 'webcomic42' === get_post_type() ) {
 
 ## Uses
 
-- [WebcomicTag::is_a_webcomic](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L257)
+- [WebcomicTag::is_a_webcomic](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L277)

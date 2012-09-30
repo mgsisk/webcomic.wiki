@@ -22,7 +22,7 @@ webcomic_transcript_fields( 42 );
 
 ## Uses
 
-- [WebcomicTag::webcomic_transcript_fields](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1636)
+- [WebcomicTag::webcomic_transcript_fields](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1658)
 
 ### Filters
 

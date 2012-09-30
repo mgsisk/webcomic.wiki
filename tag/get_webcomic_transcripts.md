@@ -36,7 +36,7 @@ if ( $transcripts = get_webcomic_transcripts( true ) ) {
 
 ## Uses
 
-- [WebcomicTag::get_webcomic_transcripts](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1557)
+- [WebcomicTag::get_webcomic_transcripts](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1579)
 
 ### Filters
 

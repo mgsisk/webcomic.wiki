@@ -31,7 +31,7 @@ the_webcomic_transcript_authors( true, '<ul class="webcomic-transcript-authors">
 
 ## Uses
 
-- [WebcomicTag::get_webcomic_transcript_authors](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1582)
+- [WebcomicTag::get_webcomic_transcript_authors](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1604)
 
 ### Filters
 

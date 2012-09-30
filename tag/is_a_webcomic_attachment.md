@@ -28,4 +28,4 @@ if ( is_a_webcomic_attachment( 0, 'webcomic42' ) ) {
 
 ## Uses
 
-- [WebcomicTag::is_a_webcomic_attachment](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L268)
+- [WebcomicTag::is_a_webcomic_attachment](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L288)

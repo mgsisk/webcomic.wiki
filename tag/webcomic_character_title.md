@@ -33,8 +33,8 @@ $character_title = WebcomicTag::webcomic_term_title( 'Character: ', 42, 'webcomi
 
 ## Uses
 
-- [WebcomicTag::webcomic_term_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1077)
 - [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L25)
+- [WebcomicTag::webcomic_term_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1099)
 
 ### Filters
 
