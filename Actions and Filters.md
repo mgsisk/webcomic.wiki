@@ -72,11 +72,11 @@ Filters the maximum allowed upload size for poster uploads. Defaults to the valu
 
 Filters the tweet text pushed to Twitter whenever a webcomic is published. Defaults to the collection-specific tweet format.
 
-### `string` [webcomic_verify_age_inline](https://github.com/mgsisk/webcomic/blob/master/-/php/shortcodes.php#L122)
+### `string` [webcomic_verify_age_inline](https://github.com/mgsisk/webcomic/blob/master/-/php/shortcodes.php#L113)
 
 Filters the output of the `verify_webcomic_age` shortcode. Defaults to a generic age verification message.
 
-### `string` [webcomic_verify_role_inline](https://github.com/mgsisk/webcomic/blob/master/-/php/shortcodes.php#L157)
+### `string` [webcomic_verify_role_inline](https://github.com/mgsisk/webcomic/blob/master/-/php/shortcodes.php#L137)
 
 Filters the output of the `verify_webcomic_role` shortcode. Defaults to a generic role verification message.
 
@@ -288,27 +288,27 @@ Filters the HTML returned by `webcomic_term_cloud` and used by `webcomic_storyli
 
 Filters the output of `webcomic_collection_cloud`.
 
-### `string` [webcomic_term_dropdown_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L5283)
+### `string` [webcomic_term_dropdown_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L5794)
 
 Filters the term titles used by `webcomic_dropdown_storylines` and `webcomic_dropdown_characters`.
 
-### `string` [webcomic_term_list_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L5398)
+### `string` [webcomic_term_list_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L5909)
 
 Filters the term titles used by `webcomic_list_storylines` and `webcomic_list_characters`.
 
-### `string` [webcomic_term_image](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L5398)
+### `string` [webcomic_term_image](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L5909)
 
 Filters the term images used by `webcomic_list_storylines` and `webcomic_list_characters`.
 
-### `string` [webcomic_term_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L5398)
+### `string` [webcomic_term_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L5909)
 
 Filters the term titles used by `webcomic_dropdown_transcript_languages`.
 
-### `string` [webcomic_transcript_term_dropdown_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L5512)
+### `string` [webcomic_transcript_term_dropdown_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6023)
 
 Filters the term titles used by `webcomic_dropdown_transcript_languages`.
 
-### `string` [webcomic_transcript_term_list_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L5585)
+### `string` [webcomic_transcript_term_list_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6096)
 
 Filters the term titles used by `webcomic_list_transcript_languages`.
 
