@@ -1,7 +1,7 @@
 Render the storyline cover on a storyline archive page.
 
 ```php
-<?php webcomic_storyline_cover( $size = 'full',  $storyline = 0,  $collection = '' )
+<?php webcomic_storyline_cover( $size = 'full',  $storyline,  $collection = '' )
 ```
 
 ## Examples

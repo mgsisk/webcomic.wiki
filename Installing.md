@@ -6,6 +6,6 @@ Once you [[have WordPress up and running|Getting Started]] you can install Webco
 
 If the automated install won't work for whatever reason you can install Webcomic manually by following these steps:
 
-1. Download and extract Webcomic from the [WordPress plugin directory](//wordpress.org/extend/plugins/webcomic) or the [GitHub master branch](//github.com/mgsisk/webcomic/downloads).
+1. Download and extract Webcomic from the <a href="//wordpress.org/extend/plugins/webcomic" target="_blank">WordPress plugin directory</a> or the [GitHub master branch](//github.com/mgsisk/webcomic/downloads).
 2. Upload the `webcomic` directory to your `wp-content/plugins` directory.
 3. Activate Webcomic through the **Plugins > Installed Plugins** administrative page.

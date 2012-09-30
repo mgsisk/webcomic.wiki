@@ -1,7 +1,7 @@
 Render a link to the previous webcomic character.
 
 ```php
-<?php previous_webcomic_character_link( $format = '%link',  $link = '&lsaquo; %title',  $target = 'archive',  $args = array() )
+<?php previous_webcomic_character_link( $format = '%link',  $link = '',  $target = 'archive',  $args = array() )
 ```
 
 ## Examples

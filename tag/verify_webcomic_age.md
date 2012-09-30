@@ -1,7 +1,7 @@
 Verify a users age against collection age limit.
 
 ```php
-<?php verify_webcomic_age( $collection = '',  $user = false,  $age = -1 )
+<?php verify_webcomic_age( $collection = '',  $user = false,  $age )
 ```
 
 ## Examples

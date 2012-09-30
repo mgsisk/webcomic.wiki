@@ -1,4 +1,4 @@
-Webcomic's **Dynamic Navigation** feature provides a simple method of enabling [AJAX-powered](//wikipedia.org/wiki/Ajax_(programming) webcomic navigation, allowing readers to browse through your comics without reloading the entire page. Both [[the Integrate option|Configuring]] and [[Webcomic-ready themes|Themes]] have built-in support for dynamic navigation, but if you're customizing an existing theme or building your own you'll need to do a tiny bit of setup to get dynamic navigation working.
+Webcomic's **Dynamic Navigation** feature provides a simple method of enabling <a href="//wikipedia.org/wiki/Ajax_(programming)" target="_blank">AJAX-powered</a> webcomic navigation, allowing readers to browse through your comics without reloading the entire page. Both [[the Integrate option|Configuring]] and [[Webcomic-ready themes|Themes]] have built-in support for dynamic navigation, but if you're customizing an existing theme or building your own you'll need to do a tiny bit of setup to get dynamic navigation working.
 
 ## How Dynamic Navigation Works
 

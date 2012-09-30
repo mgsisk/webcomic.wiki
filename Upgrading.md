@@ -8,8 +8,8 @@ I have a tendency of making drastic changes to Webcomic between major versions. 
 
 If you're upgrading to Webcomic 4 from Webcomic 1, 2, or 3 please read the following carefully:
 
-1. Upgrades are not reversible and, once begun, should not be stopped. You should [**back up your site**](//codex.wordpress.org/WordPress_Backups) before starting the *irreversible*, *unstoppable* upgrade, or click **Not Interested** to uninstall Webcomic 4.
-2. Webcomic 4 uses [the WordPress Media Library](//codex.wordpress.org/Media_Library_Screen) for file management. All of your existing webcomic files must be imported into the media library during the upgrade. Existing files will not be moved or deleted; they will be **copied** into the media library.
+1. Upgrades are not reversible and, once begun, should not be stopped. You should <a href="//codex.wordpress.org/WordPress_Backups" target="_blank">**back up your site**</a> before starting the *irreversible*, *unstoppable* upgrade, or click **Not Interested** to uninstall Webcomic 4.
+2. Webcomic 4 uses <a href="//codex.wordpress.org/Media_Library_Screen" target="_blank">the WordPress Media Library</a> for file management. All of your existing webcomic files must be imported into the media library during the upgrade. Existing files will not be moved or deleted; they will be **copied** into the media library.
 3. The permalink URL's to your webcomics may change after upgrading. Permalinks [[may be customized|Permalink Settings]] for each of your collections once the upgrade is complete.
 4. Webcomic 1, 2, and 3 themes are *not* compatible with Webcomic 4, but a selection of [[new Webcomic-ready themes|Themes]] are available for Webcomic 4.
 5. Webcomic 4 includes an array of new [[template tags, shortcodes|Template Tags and Shortcodes]], and [[widgets]] that function differently from previous versions. If you have customized an existing WordPress theme or built your own using Webcomic's template tags, shortcodes, and/or widgets your theme may need to be updated.

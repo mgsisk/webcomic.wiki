@@ -1,7 +1,7 @@
 Render a link to the last chronological webcomic.
 
 ```php
-<?php last_webcomic_link( $format = '%link',  $link = '&raquo;',  $in_same_term = false,  $excluded_terms = false,  $taxonomy = 'storyline',  $collection = '' )
+<?php last_webcomic_link( $format = '%link',  $link = '',  $in_same_term = false,  $excluded_terms = false,  $taxonomy = 'storyline',  $collection = '' )
 ```
 
 ## Examples
@@ -15,7 +15,7 @@ last_webcomic_link();
 last_webcomic_link( '%link', '%thumbnail' );
 
 // render a link to the last webcomic in the current storylines, excluding the storyline with an ID of 42
-last_webcomic_link( '<b>%link</b>', '&lt; Previous', true, 42 );
+last_webcomic_link( '<b>%link</b>', 'Last &gt;&gt;', true, 42 );
 
 // render a link to the last webcomic with a large preview in collection 42
 last_webcomic_link( '%link', '%large', false, false, '', 'webcomic42' );

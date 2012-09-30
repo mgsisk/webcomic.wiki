@@ -1,8 +1,8 @@
-Template tags are the building blocks of any WordPress theme; as [the WordPress codex](//codex.wordpress.org/Template_Tags) explains:
+Template tags are the building blocks of any WordPress theme; as <a href="//codex.wordpress.org/Template_Tags" target="_blank">the WordPress codex</a> explains:
 
 > Template tags are used within your blog's [[Templates]] to display information dynamically or otherwise customize your blog, providing the tools to make it as individual and interesting as you are.
 
-They're an essential part of [customizing existing themes](//wordpress.org/extend/themes) and [building your own](//codex.wordpress.org/Theme_Development), and Webcomic provides over 70 new template tags covering everything from basic comic display to generating character clouds. Each of the template tags listed here include an explanation of what it does, how it works, and a couple of examples showing how you might use it. Template tags **marked in bold** have a [shortcode](//codex.wordpress.org/Shortcode) equivalent.
+They're an essential part of <a href="//wordpress.org/extend/themes" target="_blank">customizing existing themes</a> and <a href="//codex.wordpress.org/Theme_Development" target="_blank">building your own</a>, and Webcomic provides over 70 new template tags covering everything from basic comic display to generating character clouds. Each of the template tags listed here include an explanation of what it does, how it works, and a couple of examples showing how you might use it. Template tags **marked in bold** have a <a href="//codex.wordpress.org/Shortcode" target="_blank">shortcode</a> equivalent.
 
 ## Utility Tags
 
@@ -13,7 +13,7 @@ These tags are useful when you need to get into some of the finer details of [[W
 
 ## Conditional tags
 
-Much like WordPress' own [condition tags](//codex.wordpress.org/Conditional_Tags), Webcomic's conditional tags are useful for altering what content is displayed and how that content is displayed based on various conditions.
+Much like WordPress' own <a href="//codex.wordpress.org/Conditional_Tags" target="_blank">condition tags</a>, Webcomic's conditional tags are useful for altering what content is displayed and how that content is displayed based on various conditions.
 
 - [[webcomic]]
 - [[is_webcomic]]

@@ -1,5 +1,3 @@
-# webcomic
-
 Is a compatible version of Webcomic installed?
 
 ```php

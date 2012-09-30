@@ -1,5 +1,3 @@
-# is_last_webcomic
-
 Is the query for the last webcomic?
 
 ```php

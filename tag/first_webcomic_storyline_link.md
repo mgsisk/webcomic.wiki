@@ -1,7 +1,7 @@
 Render a link to the first webcomic storyline.
 
 ```php
-<?php first_webcomic_storyline_link( $format = '%link',  $link = '&laquo; %title',  $target = 'archive',  $args = array(),  $collection = '' )
+<?php first_webcomic_storyline_link( $format = '%link',  $link = '',  $target = 'archive',  $args = array(),  $collection = '' )
 ```
 
 ## Examples

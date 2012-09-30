@@ -1,7 +1,7 @@
 Render the webcomic storyline title on a storyline archive page.
 
 ```php
-<?php webcomic_storyline_title( $prefix = '',  $storyline = 0,  $collection = '' )
+<?php webcomic_storyline_title( $prefix = '',  $storyline,  $collection = '' )
 ```
 
 ## Examples

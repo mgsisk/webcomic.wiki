@@ -1,7 +1,7 @@
 Render a purchase webcomic link.
 
 ```php
-<?php purchase_webcomic_link( $format = '%link',  $link = '&curren;',  $the_post = false )
+<?php purchase_webcomic_link( $format = '%link',  $link = '',  $the_post = false )
 ```
 
 ## Examples

@@ -1,7 +1,7 @@
 Render the description for a webcomic storyline.
 
 ```php
-<?php webcomic_storyline_description( $storyline = 0,  $collection = '' )
+<?php webcomic_storyline_description( $storyline,  $collection = '' )
 ```
 
 ## Examples
@@ -23,7 +23,10 @@ $description = WebcomicTag::webcomic_term_description( 1, 'webcomic42_storyline'
 
 // render the description of the webcomic storyline with an ID of 1 from collection 42
 [webcomic_storyline_description term="1" collection="webcomic42"]
-```
+## Examples
+
+```php
+<?php
 
 ## Parameters
 

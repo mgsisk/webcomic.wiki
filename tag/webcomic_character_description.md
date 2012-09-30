@@ -1,7 +1,7 @@
 Render the description for a webcomic character.
 
 ```php
-<?php webcomic_character_description( $character = 0,  $collection = '' )
+<?php webcomic_character_description( $character,  $collection = '' )
 ```
 
 ## Examples

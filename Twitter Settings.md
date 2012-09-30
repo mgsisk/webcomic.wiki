@@ -16,7 +16,7 @@ Clicking the **Sign in with Twitter** link will direct you to Twitter's site, wh
 
 Once you're all linked up you can customize the **Tweet Format** used when Webcomic posts to your Twitter account. The Tweet Format accepts a number of tags, but don't go crazy; remember the **140 character limit**:
 
-- **%url** - A [shortlink](//codex.wordpress.org/Function_Reference/the_shortlink) to the webcomic post, or the full URL if no shortlink is available. Use **%permalink** to always use the full URL.
+- **%url** - A <a href="//codex.wordpress.org/Function_Reference/the_shortlink" target="_blank">shortlink</a> to the webcomic post, or the full URL if no shortlink is available. Use **%permalink** to always use the full URL.
 - **%date** - The publish date of the webcomic.
 - **%time** - The publish time of the webcomic.
 - **%title** - The title of the webcomic.

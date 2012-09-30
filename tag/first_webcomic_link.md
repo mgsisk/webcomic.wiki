@@ -1,7 +1,7 @@
 Render a link to the first chronological webcomic.
 
 ```php
-<?php first_webcomic_link( $format = '%link',  $link = '&laquo;',  $in_same_term = false,  $excluded_terms = false,  $taxonomy = 'storyline',  $collection = '' )
+<?php first_webcomic_link( $format = '%link',  $link = '',  $in_same_term = false,  $excluded_terms = false,  $taxonomy = 'storyline',  $collection = '' )
 ```
 
 ## Examples

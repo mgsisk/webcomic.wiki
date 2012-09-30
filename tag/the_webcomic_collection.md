@@ -1,7 +1,7 @@
 Render a webcomic collection link.
 
 ```php
-<?php the_webcomic_collection( $format = '%link',  $link = '%title',  $target = 'archive',  $collection = '' )
+<?php the_webcomic_collection( $format = '%link',  $link = '',  $target = 'archive',  $collection = '' )
 ```
 
 ## Examples

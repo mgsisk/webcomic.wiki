@@ -1,4 +1,4 @@
-These settings allow you to accept print purchases and donations via [PayPal](//paypal.com). For Webcomic's purposes, **domestic** refers to the country you are selling prints and/or accepting donations from.
+These settings allow you to accept print purchases and donations via <a href="//paypal.com" target="_blank">PayPal</a>. For Webcomic's purposes, **domestic** refers to the country you are selling prints and/or accepting donations from.
 
 <center>[[-/img/commerce-settings.png]]</center>
 

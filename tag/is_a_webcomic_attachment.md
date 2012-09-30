@@ -1,7 +1,7 @@
 Is the current post a Webcomic-recognized attachment?
 
 ```php
-<?php is_a_webcomic_attachment( $the_post = false, $collection = '' )
+<?php is_a_webcomic_attachment( $the_post = false,  $collection = '' )
 ```
 
 ## Examples

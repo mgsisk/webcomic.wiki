@@ -1,7 +1,7 @@
 Render the webcomic poster on a collection archive page.
 
 ```php
-<?php webcomic_character_avatar( $size = 'full',  $character = 0,  $collection = '' )
+<?php webcomic_character_avatar( $size = 'full',  $character,  $collection = '' )
 ```
 
 ## Examples

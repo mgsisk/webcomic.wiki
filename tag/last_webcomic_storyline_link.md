@@ -1,7 +1,7 @@
 Render a link to the last webcomic storyline.
 
 ```php
-<?php last_webcomic_storyline_link( $format = '%link',  $link = '%title &raquo;',  $target = 'archive',  $args = array(),  $collection = '' )
+<?php last_webcomic_storyline_link( $format = '%link',  $link = '',  $target = 'archive',  $args = array(),  $collection = '' )
 ```
 
 ## Examples

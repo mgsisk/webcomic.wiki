@@ -18,4 +18,4 @@ To the right of each input is an example URL that will update when the slug opti
 
 Be careful when modifying permalinks: incorrect settings may result in broken pages. If your site is working fine but single webcomic pages are suddenly giving you 404 errors try changing your Permalink setting on the **Settings > Permalinks** administrative page.
 
-[Read more about permalinks at the WordPress Codex »](//codex.wordpress.org/Using_Permalinks)
+<a href="//codex.wordpress.org/Using_Permalinks" target="_blank">Read more about permalinks at the WordPress Codex »</a>

@@ -12,7 +12,7 @@ Render a formatted list of related webcomics.
 the_related_webcomics();
 
 // render an ordered list of up to to ten webcomics related by characters using small images
-the_related_webcomics( '<ol class="related-webcomics"><li>', '</li><li>', '</li></ol>', 'thumbnail', 10, false );
+the_related_webcomics( '<ol class="related-webcomics"><li>', '</li><li>', '</li></ol>', 'thumbnail', 10, false, true );
 
 // render a comma-separated list of all webcomics related by storyline to the post with an ID of 42
 the_related_webcomics( '<h2>Related Webcomics</h2><p>', ', ', '</p>', '', 0, true, false, 42 );

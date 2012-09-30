@@ -1,4 +1,4 @@
-Webcomic utilizes a number of unique [templates](//codex.wordpress.org/Templates) for certain features, allowing you to customize the display of webcomic prints, restricted access messages, webcomic transcripts, and more. These custom templates must be named appropriately and placed in a `webcomic` directory inside of the current theme directory (either the active theme or the theme you've selected for a given collection). Note that the integrate templates aren't necessary for [[Webcomic-ready themes|Themes]], but are useful if you'd like to customize how Webcomic displays various features when using [[integrate|Configuring]] with non-Webcomic themes.
+Webcomic utilizes a number of unique <a href="//codex.wordpress.org/Templates" target="_blank">templates</a> for certain features, allowing you to customize the display of webcomic prints, restricted access messages, webcomic transcripts, and more. These custom templates must be named appropriately and placed in a `webcomic` directory inside of the current theme directory (either the active theme or the theme you've selected for a given collection). Note that the integrate templates aren't necessary for [[Webcomic-ready themes|Themes]], but are useful if you'd like to customize how Webcomic displays various features when using [[integrate|Configuring]] with non-Webcomic themes.
 
 ## Feeds
 
@@ -67,7 +67,7 @@ If no prints template can be found the prints page will be identical to the sing
 transcripts-{$collectionID}.php || transcripts.php
 ```
 
-Handles the display of Webcomic transcripts, similar to [WordPress' own Comments template](//codex.wordpress.org/Theme_Development#Comments_.28comments.php.29). This template is useful for displaying transcripts related to the current webcomic, as wella s providing a transcription form for user-submitted transcripts.
+Handles the display of Webcomic transcripts, similar to <a href="//codex.wordpress.org/Theme_Development#Comments_.28comments.php.29" target="_blank">WordPress' own Comments template</a>. This template is useful for displaying transcripts related to the current webcomic, as wella s providing a transcription form for user-submitted transcripts.
 
 Themes must provide their own transcripts template if they are not using [[integration|Configuring]].
 
@@ -105,7 +105,7 @@ role-restricted-{$collectionID}.php || role-restricted.php || restricted-{$colle
 
 Handles the display of Webcomic content restricted by user role. This template is useful for controlling how warnings and errors are displayed when a user with an indeterminate or inappropriate role attempts to view role-restricted content.
 
-If no restricted template can be found Webcomic will display a generic message using [wp_die](//codex.wordpress.org/Function_Reference/wp_die).
+If no restricted template can be found Webcomic will display a generic message using <a href="//codex.wordpress.org/Function_Reference/wp_die" target="_blank">wp_die</a>.
 
 ### Example
 
@@ -129,7 +129,7 @@ age-restricted-{$collectionID}.php || age-restricted.php || restricted-{$collect
 
 Handles the display of Webcomic content restricted by user age. This template is useful for controlling how warnings and errors are displayed when a user with an indeterminate or inappropriate age attempts to view age-restricted content.
 
-If no restricted template can be found Webcomic will display a generic message using [wp_die](//codex.wordpress.org/Function_Reference/wp_die).
+If no restricted template can be found Webcomic will display a generic message using <a href="//codex.wordpress.org/Function_Reference/wp_die" target="_blank">wp_die</a>.
 
 ### Example
 
@@ -203,7 +203,7 @@ If no dynamic template can be found Webcomic will use the bundled template found
 loop_start-{$collectionID}.php || loop_start.php
 ```
 
-Handles the display of Webcomic content when a main loop begins. This is useful for displaying webcomics on the home page or on single webcomic pages or additional storyline or character archive information. You can use [conditional tags](//codex.wordpress.org/Conditional_Tags) to differentiate one page from another and display content appropriately.
+Handles the display of Webcomic content when a main loop begins. This is useful for displaying webcomics on the home page or on single webcomic pages or additional storyline or character archive information. You can use <a href="//codex.wordpress.org/Conditional_Tags" target="_blank">conditional tags</a> to differentiate one page from another and display content appropriately.
 
 If no loop start template can be found Webcomic will use the bundled template found at [`-/php/integrate/loop_start.php`](//github.com/mgsisk/webcomic/blob/master/-/php/integrate/loop_start.php).
 
@@ -277,7 +277,7 @@ If no loop start template can be found Webcomic will use the bundled template fo
 loop_end-{$collectionID}.php || loop_end.php
 ```
 
-Handles the display of Webcomic content when a main loop ends. This is useful for displaying additional webcomic information, generally near the bottom of the page. You can use [conditional tags](//codex.wordpress.org/Conditional_Tags) to differentiate one page from another and display content appropriately.
+Handles the display of Webcomic content when a main loop ends. This is useful for displaying additional webcomic information, generally near the bottom of the page. You can use <a href="//codex.wordpress.org/Conditional_Tags" target="_blank">conditional tags</a> to differentiate one page from another and display content appropriately.
 
 If no loop start template can be found Webcomic will use the bundled template found at [`-/php/integrate/loop_end.php`](//github.com/mgsisk/webcomic/blob/master/-/php/integrate/loop_end.php).
 

@@ -1,7 +1,7 @@
 Render a link to a randomly selected webcomic.
 
 ```php
-<?php random_webcomic_link( $format = '%link',  $link = '&infin;',  $in_same_term = false,  $excluded_terms = false,  $taxonomy = 'storyline',  $collection = '',  $cache = true )
+<?php random_webcomic_link( $format = '%link',  $link = '',  $in_same_term = false,  $excluded_terms = false,  $taxonomy = 'storyline',  $collection = '',  $cache = true )
 ```
 
 ## Examples
@@ -18,7 +18,7 @@ random_webcomic_link( '%link', '%thumbnail' );
 random_webcomic_link( '<b>%link</b>', 'Random Comic', true, 42 );
 
 // render a link to a random webcomic with a large preview in collection 42 using a parameterized url
-random_webcomic_link( '%link', '%large', false, false, '', 'webcomic42', true );
+random_webcomic_link( '%link', '%large', false, false, '', 'webcomic42', false );
 ```
 
 ### Shortcode

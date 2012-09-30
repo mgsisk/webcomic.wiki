@@ -1,7 +1,7 @@
 Render a link to a randomly selected webcomic character.
 
 ```php
-<?php random_webcomic_character_link( $format = '%link',  $link = '%title',  $target = 'archive',  $args = array(),  $collection = '',  $cache = true )
+<?php random_webcomic_character_link( $format = '%link',  $link = '',  $target = 'archive',  $args = array(),  $collection = '',  $cache = true )
 ```
 
 ## Examples

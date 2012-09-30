@@ -9,13 +9,13 @@ Even predesigned Webcomic-ready themes may not be enough for you, though. If you
 - Develop your own Webcomic-ready theme, or
 - Pay someone to develop your own Webcomic-ready theme.
 
-Developing a Webcomic-ready theme is just like developing any other WordPress theme. And&mdash;like many of WordPress' features&mdash;[quite a lot of information about WordPress theme development already exists](//codex.wordpress.org/Theme_Development), none of which will be repeated here. If you're just developing a theme for your own personal use I'd suggest perusing the last few sections of this guide, which contain many of the nitty-gritty details about Webcomic's more advanced features, particularly [[template tags|Template Tags and Shortcodes]].
+Developing a Webcomic-ready theme is just like developing any other WordPress theme. And&mdash;like many of WordPress' features&mdash;<a href="//codex.wordpress.org/Theme_Development" target="_blank">quite a lot of information about WordPress theme development already exists</a>, none of which will be repeated here. If you're just developing a theme for your own personal use I'd suggest perusing the last few sections of this guide, which contain many of the nitty-gritty details about Webcomic's more advanced features, particularly [[template tags|Template Tags and Shortcodes]].
 
 If you'd like to *share* your Webcomic-ready theme&mdash;which would be really awesome of you&mdash;there are a few more things to consider:
 
 - You should support all of Webcomic's various features, including dynamic navigation, age and role verification, transcripts, storylines, characters, and commerce functions. Most of these require at least one additional template file, per feature, beyond WordPress' own template requirements.
 - You should designate your theme as *Webcomic-ready* by adding a `Webcomic` attribute to the theme header in the `style.css` file that notes the minimum version of Webcomic your theme supports, like: `Webcomic: 4`. This prevents the [[integrate|Configuring]] option from causing issues with themes that already include Webcomic [[template tags|Template Tags and Shortcodes]], and may be used for other purposes in the future.
-- Your theme should be perfectly functional *without* Webcomic. This is particularly important if you want to share your theme in the [WordPress.org theme directory](//wordpress.org/extend/themes).
+- Your theme should be perfectly functional *without* Webcomic. This is particularly important if you want to share your theme in the <a href="//wordpress.org/extend/themes" target="_blank">WordPress.org theme directory</a>.
 
 ### Archimedes
 

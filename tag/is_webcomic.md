@@ -9,7 +9,7 @@ Is the query for any single webcomic?
 ```php
 <?php
 if ( is_webcomic() ) {
-	// this is aany single webcomic page
+	// this is any single webcomic page
 }
 
 if ( is_webcomic( true ) ) {

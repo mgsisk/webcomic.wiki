@@ -1,4 +1,4 @@
-Webcomic doesn't really do anything with [WordPress Pages](//codex.wordpress.org/Pages), but you might have a page&mdash;an about page, for example, or a store page&mdash;that's related to a specific [[collection|Webcomic Collections]]. If you do, it can be useful to let Webcomic know what collection the page is supposed to belong to so things like [[a collection-specific theme|General Settings]] work with the page. This is where the **Webcomic Collection** post field comes in.
+Webcomic doesn't really do anything with <a href="//codex.wordpress.org/Pages" target="_blank">WordPress Pages</a>, but you might have a page&mdash;an about page, for example, or a store page&mdash;that's related to a specific [[collection|Webcomic Collections]]. If you do, it can be useful to let Webcomic know what collection the page is supposed to belong to so things like [[a collection-specific theme|General Settings]] work with the page. This is where the **Webcomic Collection** post field comes in.
 
 [[-/img/collection-field.png|align=right|float]]
 

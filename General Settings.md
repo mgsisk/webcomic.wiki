@@ -12,7 +12,7 @@ The description is not prominent by default; it may be used in various ways, how
 
 ## Poster
 
-The poster is a representative image that can be displayed on your site, often on the collection archive page. Posters are uploaded to the [Media Library](//codex.wordpress.org/Media_Library_Screen).
+The poster is a representative image that can be displayed on your site, often on the collection archive page. Posters are uploaded to the <a href="//codex.wordpress.org/Media_Library_Screen" target="_blank">Media Library</a>.
 
 ## Theme
 

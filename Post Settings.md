@@ -4,7 +4,7 @@ These settings control some of the basic features of your webcomic posts. Disabl
 
 ## Content
 
-These features are related to webcomic post content, including **titles**, **excerpts**, the main **post editor**, and the **featured image**. When titles are disabled Webcomic will automatically set the title of new webcomics to their post ID. Using a featured image requires an active theme with [featured image support](//codex.wordpress.org/Post_Thumbnails).
+These features are related to webcomic post content, including **titles**, **excerpts**, the main **post editor**, and the **featured image**. When titles are disabled Webcomic will automatically set the title of new webcomics to their post ID. Using a featured image requires an active theme with <a href="//codex.wordpress.org/Post_Thumbnails" target="_blank">featured image support</a>.
 
 ## Discussion
 
@@ -12,8 +12,8 @@ These features are related to discussing and sharing webcomic posts, including t
 
 ## Miscellanea
 
-These features are related to more advanced post features, including [saving post **revisions**](//codex.wordpress.org/Revision_Management) for backup and comparison, handling [**custom fields**](//codex.wordpress.org/Custom_Fields), and multiple [**post formats**](//codex.wordpress.org/Post_Formats). Using post formats requires an active theme with post format support.
+These features are related to more advanced post features, including <a href="//codex.wordpress.org/Revision_Management" target="_blank">saving post **revisions**</a> for backup and comparison, handling <a href="//codex.wordpress.org/Custom_Fields" target="_blank">**custom fields**</a>, and multiple <a href="//codex.wordpress.org/Post_Formats" target="_blank">**post formats**</a>. Using post formats requires an active theme with post format support.
 
 ## Taxonomies
 
-These features allow you to add or remove additional [**taxonomies**](//codex.wordpress.org/Taxonomies) to webcomic posts in the collection. By default only Webcomic [[storylines]] and [[characters]] are available, but from here you can enable WordPress categories, tags, and any other registered taxonomy for use with webcomic posts in the collection.
+These features allow you to add or remove additional <a href="//codex.wordpress.org/Taxonomies" target="_blank">**taxonomies**</a> to webcomic posts in the collection. By default only Webcomic [[storylines]] and [[characters]] are available, but from here you can enable WordPress categories, tags, and any other registered taxonomy for use with webcomic posts in the collection.

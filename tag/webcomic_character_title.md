@@ -1,7 +1,7 @@
 Render the webcomic character name on a character archive page.
 
 ```php
-<?php webcomic_character_title( $prefix = '',  $character = 0,  $collection = '' )
+<?php webcomic_character_title( $prefix = '',  $character,  $collection = '' )
 ```
 
 ## Examples

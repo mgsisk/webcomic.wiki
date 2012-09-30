@@ -1,10 +1,10 @@
-Webcomic uses [WordPress' own media features](//codex.wordpress.org/Using_Images) to manage your webcomic images. Adding images to a webcomic post is [[discussed elsewhere|Webcomics]]; this section details some of the additional media features Webcomic provides.
+Webcomic uses <a href="//codex.wordpress.org/Using_Images" target="_blank">WordPress' own media features</a> to manage your webcomic images. Adding images to a webcomic post is [[discussed elsewhere|Webcomics]]; this section details some of the additional media features Webcomic provides.
 
 ## Additional Image Sizes
 
 <center>[[-/img/additional-sizes.png]]</center>
 
-You'll find the **Additional Image Sizes** section at the bottom of WordPress' **Settings > Media** administrative page. This section lists the image sizes that have been [added to your site](//codex.wordpress.org/Function_Reference/add_image_size) beyond the WordPress defaults of thumbnail, medium, and large. To add a new size, you'll fill in the following fields at the top of the list and click *Save Changes*:
+You'll find the **Additional Image Sizes** section at the bottom of WordPress' **Settings > Media** administrative page. This section lists the image sizes that have been <a href="//codex.wordpress.org/Function_Reference/add_image_size" target="_blank">added to your site</a> beyond the WordPress defaults of thumbnail, medium, and large. To add a new size, you'll fill in the following fields at the top of the list and click *Save Changes*:
 
 - **Name** - How the size is identified. Should be a "slug" containing only letters, numbers, and hyphens.
 - **Dimensions** - The next two fields are for the maximum width and height of the new image size.
@@ -22,7 +22,7 @@ Both of these actions are also be available on the **Edit Media** administrative
 
 ### Special Note: Bulk Actions
 
-If you take a look at the **Bulk Actions** dropdown you may notice a distinct *lack* of Detach or Regenerate options. Bulk actions for both Detach and Regenerate may be available in the future, but [a WordPress bug](//core.trac.wordpress.org/ticket/16031) currently prevents Webcomic from adding custom bulk actions.
+If you take a look at the **Bulk Actions** dropdown you may notice a distinct *lack* of Detach or Regenerate options. Bulk actions for both Detach and Regenerate may be available in the future, but <a href="//core.trac.wordpress.org/ticket/16031" target="_blank">a WordPress bug</a> currently prevents Webcomic from adding custom bulk actions.
 
 ## Webcomic Generator
 

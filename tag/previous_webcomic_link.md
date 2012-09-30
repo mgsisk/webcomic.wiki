@@ -1,7 +1,7 @@
 Render a link to the previous chronological webcomic.
 
 ```php
-<?php previous_webcomic_link( $format = '%link',  $link = '&lsaquo;',  $in_same_term = false,  $excluded_terms = false,  $taxonomy = 'storyline' )
+<?php previous_webcomic_link( $format = '%link',  $link = '',  $in_same_term = false,  $excluded_terms = false,  $taxonomy = 'storyline' )
 ```
 
 ## Examples

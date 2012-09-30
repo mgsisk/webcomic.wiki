@@ -1,7 +1,7 @@
 Render a link to the next webcomic character.
 
 ```php
-<?php next_webcomic_character_link( $format = '%link',  $link = '%title &rsaquo;',  $target = 'archive',  $args = array() )
+<?php next_webcomic_character_link( $format = '%link',  $link = '',  $target = 'archive',  $args = array() )
 ```
 
 ## Examples

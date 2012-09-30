@@ -1,5 +1,3 @@
-# is_first_webcomic
-
 Is the query for the first webcomic?
 
 ```php

@@ -4,7 +4,7 @@ Now that you've [[installed WordPress|Getting Started]] and [[Webcomic|Installin
 
 ## Integrate
 
-When enabled, Webcomic will attempt to automatically integrate basic functionality into your site. Integration may not work with certain WordPress themes and plugins, but it is the fastest way to get going with Webcomic. [Pick a theme](//wordpress.org/extend/themes), integrate, and go!
+When enabled, Webcomic will attempt to automatically integrate basic functionality into your site. Integration may not work with certain WordPress themes and plugins, but it is the fastest way to get going with Webcomic. <a href="//wordpress.org/extend/themes" target="_blank">Pick a theme</a>, integrate, and go!
 
 ## Navigate
 
