@@ -1,1 +1,1 @@
-© 2012 [Michael Sisk](http://mgsisk.com), [some rights reserved](//creativecommons.org/licenses/by-nc-sa/3.0) | [❤ Webcomic](//www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=UD3J2DJPSN9UC)
+© 2012 <a href="http://mgsisk.com" target="_blank">Michael Sisk</a>, <a href="//creativecommons.org/licenses/by-nc-sa/3.0" target="_blank">some rights reserved</a> | <a href="//www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=UD3J2DJPSN9UC" target="_blank">❤ Webcomic</a>
