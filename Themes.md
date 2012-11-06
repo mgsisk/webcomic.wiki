@@ -8,7 +8,7 @@ Inkblot is an elegant, fully responsive, highly customizable Webcomic-ready Word
 
 ## [Archimedes](//github.com/mgsisk/archimedes) by Michael Sisk
 
-<a href="//github.com/mgsisk/archimedes" target="_blank">Archimedes</a> is a barebones WordPress theme designed specifically to show you the basics of a Webcomic-ready theme. It's a good place to start when working on your own Webcomic-ready themes, and is provided specifically for that purpose: to give you a nearly blank canvas to build upon.
+Archimedes is a barebones starter theme designed specifically to show you the basics of a Webcomic-ready theme. It's a good place to start when working on your own Webcomic-ready themes, and is provided specifically for that purpose: to give you a nearly blank canvas to build upon.
 
 ## Developing Webcomic-Ready Themes
 
