@@ -34,7 +34,7 @@ the_webcomic_collection( '%link', '%thumbnail', 'first', 'webcomic42' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_collection_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L821)
+- [WebcomicTag::webcomic_collection_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L822)
 
 ### Filters
 

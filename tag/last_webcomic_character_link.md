@@ -48,7 +48,7 @@ last_webcomic_character_link( '%link', 'Last Character &gt;&gt;', 'first', array
 ## Uses
 
 - [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L25)
-- [WebcomicTag::relative_webcomic_term_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1034)
+- [WebcomicTag::relative_webcomic_term_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1035)
 
 ### Filters
 

@@ -44,4 +44,4 @@ the_related_webcomics( '<h2>Related Webcomics</h2><p>', ', ', '</p>', '', 0, tru
 
 ## Uses
 
-- [WebcomicTag::the_related_webcomics](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L504)
+- [WebcomicTag::the_related_webcomics](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L505)

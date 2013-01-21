@@ -29,7 +29,7 @@ webcomic_transcripts_link( '%link', 'Transcribe Me!', 'Read Transcripts', 'Trans
 
 ## Uses
 
-- [WebcomicTag::webcomic_transcripts_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1526)
+- [WebcomicTag::webcomic_transcripts_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1527)
 
 ### Filters
 

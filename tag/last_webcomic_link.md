@@ -48,7 +48,7 @@ last_webcomic_link( '%link', '%large', false, false, '', 'webcomic42' );
 
 ## Uses
 
-- [WebcomicTag::relative_webcomic_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L671)
+- [WebcomicTag::relative_webcomic_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L672)
 
 ### Filters
 

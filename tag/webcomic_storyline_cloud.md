@@ -55,7 +55,7 @@ webcomic_storyline_cloud( array( 'image' => 'thumbnail' ) );
 
 ## Uses
 
-- [WebcomicTag::webcomic_term_cloud](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2503)
+- [WebcomicTag::webcomic_term_cloud](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2504)
 
 ### Filters
 

@@ -27,4 +27,4 @@ if ( is_tax( 'webcomic42_character', 'zaphod-beeblebrox' ) ) {
 
 ## Uses
 
-- [WebcomicTag::is_webcomic_tax](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L253)
+- [WebcomicTag::is_webcomic_tax](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L254)

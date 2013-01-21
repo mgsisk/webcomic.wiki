@@ -33,4 +33,4 @@ if ( have_webcomic_transcripts( false, '', 42 ) ) {
 
 ## Uses
 
-- [WebcomicTag::have_webcomic_transcripts](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L312)
+- [WebcomicTag::have_webcomic_transcripts](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L313)

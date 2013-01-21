@@ -6,9 +6,9 @@ Webcomic cannot be installed on <a href="//wordpress.com" target="_blank">WordPr
 
 Alternatively, you could setup a local web server on your own computer to play around with WordPress and Webcomic. This is easier than it may sound, but still too involved to be covered in any great detail here. If this alternative sounds intriguing I would point you to <a href="http://wampserver.com" target="_blank">WAMP (for Windows)</a>, <a href="http://mamp.info" target="_blank">MAMP (for OS X)</a>, or <a href="http://www.apachefriends.org" target="_blank">XAMPP (for Linux)</a>. OS X users might also like to <a href="//akrabat.com/php/setting-up-php-mysql-on-os-x-10-7-lion" target="_blank">use the web server built into OS X</a> (a setup I would recommend, but configuring everything is not for the faint of heart).
 
-## WordPress 3.3+
+## WordPress 3.4+
 
-Once you have a web host you'll need to install WordPress. Many web hosts now offer automated WordPress installation (just make sure it's at least WordPress 3.3), but <a href="//codex.wordpress.org/Installing_WordPress" target="_blank">manually installing it</a> is a relatively simple process. Some familiarity with how WordPress works will be helpful: publishing posts, using tags and categories, and uploading images are all basic WordPress features that you'll be using with Webcomic. Information on <a href="//codex.wordpress.org/Getting_Started_with_WordPress" target="_blank">getting started with WordPress</a> is embarrassingly easy to find and won't be duplicated here.
+Once you have a web host you'll need to install WordPress. Many web hosts now offer automated WordPress installation (just make sure it's at least WordPress 3.4), but <a href="//codex.wordpress.org/Installing_WordPress" target="_blank">manually installing it</a> is a relatively simple process. Some familiarity with how WordPress works will be helpful: publishing posts, using tags and categories, and uploading images are all basic WordPress features that you'll be using with Webcomic. Information on <a href="//codex.wordpress.org/Getting_Started_with_WordPress" target="_blank">getting started with WordPress</a> is embarrassingly easy to find and won't be duplicated here.
 
 ## Web Technologies
 

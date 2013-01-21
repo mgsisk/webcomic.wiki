@@ -33,9 +33,9 @@ $poster = WebcomicTag::webcomic_term_image( 'medium', 42, 'webcomic42' );
 
 ## Uses
 
-- [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L25)
-- [WebcomicTag::webcomic_term_image](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1132)
+- [WebcomicTag::webcomic_term_image](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1133)
 
 ### Filters
 
 - [[webcomic_term_image|Actions and Filters#string-webcomic_term_image]]
+- [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L25)

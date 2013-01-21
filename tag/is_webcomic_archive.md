@@ -19,4 +19,4 @@ if ( is_post_type_archive( 'webcomic42' ) ) {
 
 ## Uses
 
-- [WebcomicTag::is_webcomic_archive](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L235)
+- [WebcomicTag::is_webcomic_archive](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L236)
