@@ -16,7 +16,7 @@ Clicking the **Sign in with Twitter** link will direct you to Twitter's site, wh
 
 Once you're all linked up you can customize the **Tweet Format** used when Webcomic posts to your Twitter account. The Tweet Format accepts a number of tags, but don't go crazy; remember the **140 character limit**:
 
-- **%url** - A <a href="//codex.wordpress.org/Function_Reference/the_shortlink" target="_blank">shortlink</a> to the webcomic post, or the full URL if no shortlink is available. Use **%permalink** to always use the full URL.
+- **%url** - A <a href="//codex.wordpress.org/Function_Reference/the_shortlink" target="_blank">shortlink</a> to the webcomic post, or the full permalink if no shortlink is available. The **%permalink** tag will always use the full permalink.
 - **%date** - The publish date of the webcomic.
 - **%time** - The publish time of the webcomic.
 - **%title** - The title of the webcomic.
@@ -25,5 +25,6 @@ Once you're all linked up you can customize the **Tweet Format** used when Webco
 - **%site-name** - The name of your website.
 - **%storylines** - The names of all storylines the webcomic is a part of, converted to <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>.
 - **%characters** - The names of all characters appearing in the webcomic, converted to <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>.
-- **%collection** - The names of the collection converted to a <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>.
+- **%collection** - The name of the collection converted to a <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>.
 - **%collection-name** - The unhashed collection name.
+- **%field:the-key** - The value of a webcomic post custom field specified by the custom field key. If your custom field key has spaces in it you should use the format **%field:{The Key}**.

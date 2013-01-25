@@ -4,7 +4,7 @@ Widgets are a useful WordPress feature that lets you add bits of functionality t
 
 Displays a [[dynamically navigable webcomic|Dynamic Navigation]]. Using this widget requires that [[dynamic navigation|Configuring]] be enabled.
 
-<center>[[-/img/widget-dynamic-webcomic.png]]</center>
+<center>[[-/img/widget-dynamic-webcomic1.png]]<br>[[-/img/widget-dynamic-webcomic2.png]]</center>
 
 - **Title** - A title to display with the widget.
 - **Collection** - The collection to display webcomics from. Selecting *(current collection)* will use whatever collection Webcomic has determined the current page is related to. This may result in *no collection being specified* in ambiguous situations (like on the site homepage) in which case the widget will not appear.
@@ -36,7 +36,7 @@ Displays a link to the first, last, or a random webcomic in the selected collect
 
 Displays a [[donation form|webcomic_donation_form]] readers can use to donate money via Paypal. Using this widget requires that at least one of your collections have a valid [[business email|Commerce Settings]].
 
-<center>[[-/img/widget-webcomic-donation.png]]</center>
+<center>[[-/img/widget-webcomic-donation1.png]]<br>[[-/img/widget-webcomic-donation2.png]]</center>
 
 - **Title** - A title to display with the widget.
 - **Label** - Text to display on the donation button.

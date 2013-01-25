@@ -24,6 +24,24 @@ Both of these actions are also be available on the **Edit Media** administrative
 
 If you take a look at the **Bulk Actions** dropdown you may notice a distinct *lack* of Detach or Regenerate options. Bulk actions for both Detach and Regenerate may be available in the future, but <a href="//core.trac.wordpress.org/ticket/16031" target="_blank">a WordPress bug</a> currently prevents Webcomic from adding custom bulk actions.
 
+## Webcomic Attacher
+
+<center>[[-/img/webcomic-attacher.png]]</center>
+
+The Webcomic Attacher (found on the **Media > Webcomic Attacher** administrative page) is useful if you have a lot of existing media that you'd like to attach to existing webcomic posts. To use the Webcomic Attacher you'll need to tell Webcomic how you want to match media with posts by adjusting the settings:
+
+- **Collection** specifies the collection that Webcomic posts will be matched from.
+- **Match post…** specifies what post attribute should be used to match posts with media.
+- **With media…** specifies what media attribute should be use to match media with posts.
+- **Date Format** is the date format to use when using post or media dates for comparison
+- **Custom Field Key** is the name of the custom field to use when using a post custom field for comparison.
+
+After clicking **Find Matches** Webcomic will compare all orphaned posts in the selected collection to all unattached media in your Library and list any matches it finds on the right. You can verify these matches and uncheck the ones you don't want to save.
+
+Webcomic may find more than one match between media and posts, and will uncheck and highlight these additional matches. Media can only be attached to one post, so it's a good idea to check these additional matches to see if they're a better fit than the first match Webcomic found.
+
+When you're ready click **Attach Media** to attach selected media to their matched post.
+
 ## Webcomic Generator
 
 <center>[[-/img/webcomic-generator.png]]</center>
@@ -32,9 +50,9 @@ The Webcomic Generator (found on the **Media > Webcomic Generator** administrati
 
 On the left side is the Webcomic Generator form where you can control how posts will be generated for the selected images:
 
-- **Collection** - Specifies what [[collection|Webcomic Collections]] the generated posts will belong to.
-- **Start on...** - The first selected image will be published on this date.
-- **Publish every...** - Subsequent posts will be published on the days of the week you specify here, relative to the starting date.
-- **Save posts as drafts** - Instead of being published, all generated posts will be saved as drafts, requiring you to manually publish them.
+- **Collection** specifies the [[collection|Webcomic Collections]] that all of the generated webcomics will belong to.
+- **Start on...** specifies the the date to begin publishing the selected images. The first selected image in the list will be published on this date
+- **Publish every...** allows you to select which days of the week to publish subsequent files. The generator will work through the list from top to bottom, publishing selected files based on the days you select. You can reorder the images on the right by dragging and dropping the table rows to ensure they publish in the correct order.
+- **Save posts as drafts** will cause all of the webcomics created by the generator to be drafted. These posts will not appear on your site until you publish them.
 
-When everything is set to your liking click **Generate Webcomics** and Webcomic will work through the list of selected images from top to bottom (oldest to newest), generating posts as it goes.
+When everything is set to your liking click **Generate Webcomics** and Webcomic will work through the list of selected images from top to bottom, generating posts as it goes. Generated posts use the media filename for the post title.

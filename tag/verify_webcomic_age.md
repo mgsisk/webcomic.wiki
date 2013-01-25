@@ -10,7 +10,7 @@ Verify a users age against collection age limit.
 <?php
 if ( is_null( verify_webcomic_age() ) ) {
 	// the current user's age has not be checked
-} else if ( verify_webcomic_age() ) {
+} elseif ( verify_webcomic_age() ) {
 	// the current user is old enough to view content in the current collection
 } else {
 	// the current user is not old enough to view content in the current collection

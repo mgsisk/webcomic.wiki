@@ -40,23 +40,23 @@ Triggered after webcomic transcript form output has ended.
 
 Triggered if transcription is closed.
 
-### [webcomic_loop_end](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L867)
+### [webcomic_loop_end](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L942)
 
 Triggered during integration just before Webcomic content is appended to the end of a WordPress loop.
 
-### [webcomic_loop_start](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L890)
+### [webcomic_loop_start](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L965)
 
 Triggered during integration just before Webcomic content is prepended to the start of a WordPress loop.
 
-### [webcomic_ipn](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L1003)
+### [webcomic_ipn](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L1078)
 
 Triggered prior to processing a Paypal IPN request.
 
-### [webcomic_transcript_submit](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L1184)
+### [webcomic_transcript_submit](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L1259)
 
 Triggered prior to processing a user-submitted transcript.
 
-### [webcomic_transcript_submitted](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L1184)
+### [webcomic_transcript_submitted](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L1259)
 
 Triggered after processing a user-submitted transcript.
 
@@ -67,10 +67,6 @@ Filter hooks modify text and other values Webcomic uses, such as [[template tag|
 ### `integer` [webcomic_upload_size_limit](https://github.com/mgsisk/webcomic/blob/master/-/php/config.php#L408)
 
 Filters the maximum allowed upload size for poster uploads. Defaults to the value returned by `wp_max_upload_size`.
-
-### `string` [webcomic_tweet](https://github.com/mgsisk/webcomic/blob/master/-/php/posts.php#L242)
-
-Filters the tweet text pushed to Twitter whenever a webcomic is published. Defaults to the collection-specific tweet format.
 
 ### `string` [webcomic_verify_age_inline](https://github.com/mgsisk/webcomic/blob/master/-/php/shortcodes.php#L113)
 
@@ -320,6 +316,10 @@ Filters the maximum allowed upload size for cover and avatar uploads. Defaults t
 
 Filters the maximum allowed upload size for cover and avatar uploads. Defaults to the value returned by `wp_max_upload_size`.
 
-### `array` [webcomic_opengraph](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L315)
+### `array` [webcomic_opengraph](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L316)
 
 Filters the Open Graph data Webcomic adds to all Webcomic-related pages.
+
+### `string` [webcomic_tweet](https://github.com/mgsisk/webcomic/blob/master/webcomic.php#L580)
+
+Filters the tweet text pushed to Twitter whenever a webcomic is published. Defaults to the collection-specific tweet format.

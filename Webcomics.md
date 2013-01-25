@@ -16,10 +16,6 @@ Just like normal posts, you have the ability to <a href="//codex.wordpress.org/P
 - **Sell Prints** - Enables or disables print sales for the webcomic.
 - **Original Print Available** - Whether or not an original, traditional-media print is available for the webcomic.
 
-### Special Note: Screen Options
-
-The All Webcomics administrative page includes a number of <a href="//codex.wordpress.org/Posts_Screen#Screen_Options" target="_blank">screen options</a> that let you customize both the visible columns and number of webcomics per page (just like WordPress' own All Posts administrative page). Due to <a href="//core.trac.wordpress.org/ticket/18323" target="_blank">a bug in WordPress</a>, however, it is not possible to change the number of webcomics displayed per page.
-
 ## Adding and Editing Webcomics
 
 You can add a new webcomic to a collection by clicking the **Add New** link on the All Webcomics page or in the administrative sidebar. To edit an existing webcomic, just click it's title or the **Edit** link that pops up when you hover over it in the webcomics table on the All Webcomics page. Like the All Webcomics page, the **Add New Webcomic** and **Edit Webcomic** pages are <a href="//codex.wordpress.org/Writing_Posts" target="_blank">suspiciously similar to WordPress' own add/edit post pages</a>, with a few Webcomic-specific additions.
@@ -28,13 +24,15 @@ You can add a new webcomic to a collection by clicking the **Add New** link on t
 
 [[-/img/media-field.png|align=right|float]]
 
-In the right sidebar should be the **Webcomic Media** post field, which displays any imagery attached to the webcomic. Webcomic uses WordPress' own media features for image management, and will automatically recognize any images attached to a webcomic post and display small previews of them in the Webcomic Media post field. Clicking any of these will take you to the **Gallery** tab of <a href="//codex.wordpress.org/Inserting_Images_into_Posts_and_Pages" target="_blank">WordPress' media uploader</a>. If the webcomic has no attached media an **Add Attachments** link will appear which displays the media uploader when clicked, allowing you to upload new images for the webcomic. The Webcomic Media post field preview will update once you've dismissed the upload popup.
+In the right sidebar should be the **Webcomic Media** post field, which displays any imagery attached to the webcomic. Webcomic uses WordPress' own media features for image management, and will automatically recognize any images attached to a webcomic post and display small previews of them in the Webcomic Media post field. Clicking any of these will take you to <a href="//codex.wordpress.org/Inserting_Images_into_Posts_and_Pages" target="_blank">WordPress' media uploader</a>. If the webcomic has no attached media an **Add Media** link will appear which displays the media uploader when clicked, allowing you to upload new images for the webcomic. The Webcomic Media post field preview will update once you've dismissed the upload popup.
 
-Webcomic will treat any images attached to a webcomic post as part of the webcomic image, displaying them one after the other on your site. You can change the order Webcomic will display multiple images in from the Gallery tab. Just drag the images into the order you'd like and click **Save all changes**.
+<center>[[-/img/media-tab.png]]</center>
+
+Webcomic will treat any images attached to a webcomic post as part of the webcomic image, displaying them one after the other on your site. You can change the order Webcomic will display multiple images in–as well as regenerate thumbnails for each or detach them from the webcomic post–from the **Webcomic Media** tab in the WordPress media uploader. Just drag the images into the order you'd like and Webcomic will automatically save the new order.
 
 ### Special Note: Attaching vs Inserting
 
-Note that you don't have to *insert* images into a webcomic post; Webcomic automatically recognizes images attached to a post and has [[dedicated template tags and shortcodes|Template Tags and Shortcodes]] for displaying these images. Inserting your images directly into the post is not necessary and may cause images to display more than once.
+Note that **you don't have to insert images** into a webcomic post; Webcomic automatically recognizes images attached to a post and has [[dedicated template tags and shortcodes|Template Tags and Shortcodes]] for displaying these images. Inserting your images directly into the post is not necessary and may cause images to display more than once.
 
 ### Webcomic Commerce
 

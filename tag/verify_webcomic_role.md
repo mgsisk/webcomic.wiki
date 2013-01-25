@@ -10,7 +10,7 @@ Verify a users role against allowed collection roles.
 <?php
 if ( is_null( verify_webcomic_role() ) ) {
 	// the current user is not logged in
-} else if ( verify_webcomic_role() ) {
+} elseif ( verify_webcomic_role() ) {
 	// the current user has permission to view content in the current collection
 } else {
 	// the current user does not have permission to view content in the current collection
