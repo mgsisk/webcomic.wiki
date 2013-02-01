@@ -40,6 +40,7 @@ Much like WordPress' own <a href="//codex.wordpress.org/Conditional_Tags" target
 These template tags are useful for displaying basic webcomic information.
 
 - **[[the_webcomic]]**
+- **[[webcomic_count]]**
 - **[[the_related_webcomics]]**
 - **[[previous_webcomic_link]]**
 - **[[next_webcomic_link]]**

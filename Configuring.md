@@ -1,4 +1,4 @@
-Now that you've [[installed WordPress|Getting Started]] and [[Webcomic|Installing]] you can dive right and start publishing your comics. You may, however, want to tweak a few settings before diving too far into the deep end. Most Webcomic settings are [[collection-specific|Webcomic Collections]], but a handful of global settings can be found on the **Settings > Webcomic** administrative page. The settings on this page affect *all* your webcomics.
+Now that you've [[installed WordPress|Getting Started]] and [[Webcomic|Installing]] you can dive right in and start publishing your comics. You may, however, want to tweak a few settings before diving too far into the deep end. Most Webcomic settings are [[collection-specific|Webcomic Collections]], but a handful of global settings can be found on the **Settings > Webcomic** administrative page. The settings on this page affect *all* your webcomics.
 
 <center>[[-/img/configuring.png]]</center>
 
@@ -8,14 +8,7 @@ When enabled, Webcomic will attempt to automatically integrate basic functionali
 
 ## Navigate
 
-Changes how users browse through webcomics on your site. **Dynamic navigation** will attempt to load webcomics without refreshing the page. This makes browsing significantly faster, but may not work in all situations and will affect cost per impression advertising. When **keyboard shortcuts** are enabled users can press the following button combinations to navigate through webcomics:
-
-- ← Previous Webcomic
-- → Next Webcomic
-- Shift + ← First Webcomic
-- Shift + → Last Webcomic
-- Shift + ↓ Random Webcomic
-- Shift + ↑ Purchase Webcomic
+Changes how users browse through webcomics on your site. **[[Dynamic navigation|Dynamic Navigation]]** will attempt to load webcomics without refreshing the page. This makes browsing significantly faster, but may not work in all situations and will affect cost per impression advertising. When **[[touch gestures]]** are enabled readers can use swipe gestures to navigate your webcomics. When **[[keyboard shortcuts]]** are enabled users can press certain button combinations to navigate through webcomics.
 
 ## Uninstall
 

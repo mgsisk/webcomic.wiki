@@ -2,7 +2,7 @@ Webcomic's **Dynamic Navigation** feature provides a simple method of enabling <
 
 ## How Dynamic Navigation Works
 
-Webcomic handles the technical bits related to dynamic navigation, but it requires a small amount of setup to get going. Because we're only reloading *part* of a page we need to tell Webcomic which part of the page to reload. This is done with a **webcomic container**:
+Webcomic handles the technical bits related to dynamic navigation, but it requires a small amount of setup to get going. Because we're only reloading *part* of a page we need to tell Webcomic which part of the page to reload. This is done with a **dynamic webcomic container**:
 
 ```html
 <div data-webcomic-container>
@@ -39,17 +39,17 @@ Dynamic navigation is great, but maybe one container isn't enough for you. Maybe
 Webcomic has a simple method for defining multiple containers:
 
 ```php
-<div data-webcomic-container="primary-comic">
+<div data-webcomic-container="sidebar-comic">
 	<?php the_webcomic(); ?>
 	<nav><?php previous_webcomic_link(); ?> | <?php next_webcomic_link(); ?></nav>
 </div>
 
 <?php /* Somewhere else on the page, in a different loop... */ ?>
 
-<div data-webcomic-container="sidebar-comic">
+<div data-webcomic-container>
 	<?php the_webcomic(); ?>
 	<nav><?php previous_webcomic_link(); ?> | <?php next_webcomic_link(); ?></nav>
 </div>
 ```
 
-Unlike the first example, here we've assigned an ID to the container using `data-webcomic-container`. Webcomic will recognize these as unique containers and reload them appropriately. For example, clicking next in the first container will reload *only* that container; nothing will happen to the comic in the other container. This way you can have any number of dynamic navigation blocks on a single page.
+Unlike the first example, here we've assigned an ID to the first container using `data-webcomic-container`. Webcomic will recognize these as unique containers and reload them appropriately. For example, clicking next in the first container will reload *only* that container; nothing will happen to the comic in the other container. This way you can have any number of dynamic navigation blocks on a single page.

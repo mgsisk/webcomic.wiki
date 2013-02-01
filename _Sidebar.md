@@ -18,11 +18,17 @@
 	- [[Pages]]
 	- [[Transcripts]]
 	- [[Commerce]]
-- **[[Advanced Topics]]**
+- **[[Odds and Ends]]**
 	- [[Widgets]]
-	- [[Themes]]
+	- [[Themes]]s
+	- [[Universal URLs]]
+	- [[Internationalization]]
+	- [[OpenGraph and Twitter Cards]]
+- **[[Advanced Topics]]**
 	- [[Templates]]
 	- [[Dynamic Navigation]]
+	- [[Touch Gestures]]
+	- [[Keyboard Shortcuts]]
 	- [[Template Tags and Shortcodes]]
 	- [[Actions and Filters]]
 - **[[Webcomic Alternatives]]**
