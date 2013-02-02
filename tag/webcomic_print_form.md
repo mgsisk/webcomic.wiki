@@ -39,7 +39,7 @@ webcomic_print_form( 'cart', 'View Your Cart' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_print_form](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1430)
+- [WebcomicTag::webcomic_print_form](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1442)
 
 ### Filters
 

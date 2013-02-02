@@ -54,7 +54,7 @@ webcomic_dropdown_collections( array( 'collection' => 'webcomic42', 'webcomics' 
 
 ## Uses
 
-- [WebcomicTag::webcomic_dropdown_collections](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2130)
+- [WebcomicTag::webcomic_dropdown_collections](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2142)
 
 ### Filters
 

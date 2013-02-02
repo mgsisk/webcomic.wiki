@@ -23,7 +23,7 @@ the_webcomic_transcript_languages( '<ul class="webcomic-transcript-languages"><l
 
 ## Uses
 
-- [WebcomicTag::get_the_webcomic_transcript_term_list](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1635)
+- [WebcomicTag::get_the_webcomic_transcript_term_list](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1647)
 
 ### Filters
 

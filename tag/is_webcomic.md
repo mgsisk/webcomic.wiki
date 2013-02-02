@@ -27,4 +27,4 @@ if ( is_singular( 'webcomic42' ) ) {
 
 ## Uses
 
-- [WebcomicTag::is_webcomic](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L174)
+- [WebcomicTag::is_webcomic](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L175)

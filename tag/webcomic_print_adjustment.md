@@ -32,7 +32,7 @@ webcomic_print_amount( 'original-shipping', 42 );
 
 ## Uses
 
-- [WebcomicTag::webcomic_print_adjustment](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1356)
+- [WebcomicTag::webcomic_print_adjustment](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1368)
 
 ### Filters
 

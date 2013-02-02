@@ -59,8 +59,8 @@ webcomic_list_characters( array( 'collection' => 'webcomic42', 'show_description
 
 ## Uses
 
-- [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L25)
-- [WebcomicTag::webcomic_list_terms](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2269)
+- [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L26)
+- [WebcomicTag::webcomic_list_terms](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2281)
 
 ### Filters
 

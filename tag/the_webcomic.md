@@ -42,7 +42,7 @@ the_webomic( 'large', 'next', 42, false, 'storyline' );
 
 ## Uses
 
-- [WebcomicTag::the_webcomic](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L438)
+- [WebcomicTag::the_webcomic](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L439)
 
 ### Filters
 

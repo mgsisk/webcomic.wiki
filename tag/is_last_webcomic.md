@@ -30,4 +30,4 @@ if ( is_last_webcomic( false, false, '', 'webcomic42' ) ) {
 
 ## Uses
 
-- [WebcomicTag::is_relative_webcomic](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L188)
+- [WebcomicTag::is_relative_webcomic](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L189)

@@ -32,9 +32,9 @@ $description = WebcomicTag::webcomic_term_description( 1, 'webcomic42_character'
 
 ## Uses
 
-- [WebcomicTag::webcomic_term_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1117)
+- [WebcomicTag::webcomic_term_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1129)
 
 ### Filters
 
 - [[webcomic_term_description|Actions and Filters#string-webcomic_term_description]]
-- [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L25)
+- [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L26)

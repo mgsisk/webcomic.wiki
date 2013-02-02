@@ -49,4 +49,4 @@ if ( verify_webcomic_age( 'webcomic42', 2 ) ) {
 
 ## Uses
 
-- [WebcomicTag::verify_webcomic_age](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L356)
+- [WebcomicTag::verify_webcomic_age](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L357)
