@@ -28,7 +28,3 @@ Once you're all linked up you can customize the **Tweet Format** used when Webco
 - **%collection** - The name of the collection converted to a <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>.
 - **%collection-name** - The unhashed collection name.
 - **%field:the-key** - The value of a webcomic post custom field specified by the custom field key. If your custom field key has spaces in it you should use the format **%field:{The Key}**.
-
-## Twitter Cards
-
-Twitter Cards do not require a Twitter Application. Webcomic automatially generates the necessary information for Twitter Cards on all Webcomic-related pages (as part of it's [[OpenGraph support|Odds and Ends]]), but you must opt-in to have these cards displayed and Twitter must approve the integration. This process only needs to be done once for your entire site. Visit <a href="//dev.twitter.com/docs/cards" target="_blank">Participate in Twitter Cards</a> to opt-in. You can find appropriate URL's to use for the **Example Summary Card URL** and **Example Photo Card URL** in the Help tab on any collection settings administrative page.
