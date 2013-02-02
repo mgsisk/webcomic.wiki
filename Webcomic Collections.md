@@ -1,4 +1,4 @@
-Now that you're [[up|Getting Started]] [[and|Installing]] [[running|Configuring]] it's time to talk about **collections**. A Webcomic collection is all of the posts, storylines, and characters that make up a single, ongoing comic series. The entirety of Penny-Arcade, for example, would be a single collection in Webcomic, possibly with several storylines and characters.
+Now that you're [[up|Getting Started]] [[and|Installing]] [[running|Configuring]] it's time to talk about **collections**. A Webcomic collection is all of the posts, storylines, and characters that make up a single, ongoing webcomic series. The entirety of Penny-Arcade, for example, would be a single collection in Webcomic, possibly with several storylines and characters.
 
 [[-/img/admin-nav.png|align=right|float]]
 
@@ -8,15 +8,15 @@ Webcomic automatically creates your first collection during installation, **Unti
 
 ## Adding Collections
 
-To create a new collection, enter a collection name in the textbox just above the Collections table and click *Add Collection*. You can also click *Add Collection* without entering a name and Webcomic will create a new **Untitled Webcomic** collection.
+To create a new collection, enter a collection name in the textbox just above the Collections table and click **Add Collection**. You can also click **Add Collection** *without* entering a name and Webcomic will create a new **Untitled Webcomic** collection.
 
 ## Deleting Collections
 
-Webcomic requires at least one collection, so the very first collection created during installation cannot be deleted. Any other collections may be deleted by checking the box next to the collection's name, selecting an action from the *Bulk Actions* dropdown at the bottom of the Collections table, and then clicking *Save Changes*.
+Webcomic requires at least one collection, so the very first collection created during installation cannot be deleted. Any other collection may be deleted by checking the box next to the collection's name, selecting an action from the **Bulk Actions** dropdown at the bottom of the Collections table, and then clicking **Save Changes**.
 
-Selecting **Delete and Save** will delete the collection and it's settings, but convert any webcomics (and their transcripts) into posts, storylines into categories, and characters (and transcript languages, as necessary) into tags.
+Selecting **Delete and Save** will delete the collection and it's settings, but convert any webcomics and their transcripts into posts, storylines into categories, and characters and transcript languages into tags.
 
-Selecting **Delete Permanently** does *exactly what it says*: everything related to the collection&mdash;including webcomics (and their transcripts), storylines, and characters&mdash;will be deleted. Uploaded media will not be deleted.
+Selecting **Delete Permanently** does **exactly what it says**: everything related to the collection&mdash;including webcomics and their transcripts, storylines, and characters&mdash;will be deleted. Uploaded media will not be deleted.
 
 ## Configuring Collections
 

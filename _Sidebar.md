@@ -20,7 +20,7 @@
 	- [[Commerce]]
 - **[[Odds and Ends]]**
 	- [[Widgets]]
-	- [[Themes]]s
+	- [[Themes]]
 	- [[Universal URLs]]
 	- [[Internationalization]]
 	- [[OpenGraph and Twitter Cards]]
