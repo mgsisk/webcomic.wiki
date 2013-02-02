@@ -22,10 +22,10 @@ There are also storyline and character versions of universal URLs:
 - http://domain.com?last_webcomic_term
 - http://domain.com?random_webcomic_term
 
-And–like the normal universal URLs, we can get very specific:
+And–like the normal universal URLs–we can get very specific:
 
 - http://domain.com?first_webcomic_term=webcomic42_storyline
 - http://domain.com?last_webcomic_term=webcomic42_character&target=first
 - http://domain.com?random_webcomic_term=webcomic42_character&target=last
 
-See the arguments accepted by [[first_webcomic_character_link]]/[[first_webcomic_storyline_link]], [[last_webcomic_character_link]]/[[last_webcomic_storyline_link]], and [[random_webcomic_character_link]]/[[random_webcomic_storyline_link]] for more information.
+See the arguments accepted by [[first_webcomic_character_link]] / [[first_webcomic_storyline_link]], [[last_webcomic_character_link]] / [[last_webcomic_storyline_link]], and [[random_webcomic_character_link]] / [[random_webcomic_storyline_link]] for more information.
