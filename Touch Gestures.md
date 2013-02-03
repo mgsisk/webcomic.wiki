@@ -15,7 +15,7 @@ Webcomic handles the technical bits related to touch gestures, but it requires a
 
 ```html
 <div data-webcomic-gestures>
-<!-- Webcomic will take over when readers perform certain gestures in this sectio of the page -->
+<!-- Webcomic will take over when readers perform certain gestures in this section of the page -->
 </div>
 ```
 
