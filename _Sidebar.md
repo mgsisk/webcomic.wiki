@@ -18,14 +18,15 @@
 	- [[Pages]]
 	- [[Transcripts]]
 	- [[Commerce]]
-- **[[Advanced Topics]]**
+- **[[Additional Topics]]**
 	- [[Widgets]]
 	- [[Themes]]
 	- [[Templates]]
 	- [[Dynamic Navigation]]
 	- [[Touch Gestures]]
 	- [[Keyboard Shortcuts]]
-	- [[Template Tags and Shortcodes]]
-	- [[Actions and Filters]]
+- **[[Template Tags and Shortcodes]]**
+- **[[Actions and Filters]]**
 - **[[Odds and Ends]]**
+---
 - **[[Webcomic Alternatives]]**
