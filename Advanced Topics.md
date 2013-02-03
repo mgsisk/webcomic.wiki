@@ -1,7 +1,0 @@
-If you were just looking for information on the basics of using Webcomic and it's various features, congratulations! You should have all the tools you need to get going with Webcomic. If you'd like to squeeze Webcomic for all it's worth, however, read on.
-
-## Under the Hood
-
-There's a lot more to Webcomic than the features we've discussed so far. Take the [[feed setting|General Settings]], for example; turning it on automatically adds comic previews to your site feeds. If you want, though, you can [[fully customize how webcomics appear in your feeds with a unique template|Templates]]. Likewise, [[dynamic navigation]] doesn't require using the **[[Integrate|Configuring]]** feature or even [[a Webcomic-ready theme|Themes]], and can also be fully customized with a unique template.
-
-In fact, if you're not afraid of a little PHP, *most* of Webcomic's features can be customized to suit your specific needs. The core of Webcomic's features come in the form of [[over 70 unique template tags|Template Tags and Shortcodes]] (many with <a href="//codex.wordpress.org/Shortcode" target="_blank">shortcode</a> variants) for building and customizing WordPress themes, nearly all of which have [[actions and filters]] that can be hooked into and further modified without altering Webcomic itself.

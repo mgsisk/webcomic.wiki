@@ -18,7 +18,7 @@
 	- [[Pages]]
 	- [[Transcripts]]
 	- [[Commerce]]
-- **[[Advanced Topics]]**
+- **[[Beyond Management]]**
 	- [[Widgets]]
 	- [[Themes]]
 	- [[Templates]]
