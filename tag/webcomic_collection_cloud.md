@@ -55,7 +55,7 @@ webcomic_collection_cloud( array( 'image' => 'thumbnail' ) );
 
 ## Uses
 
-- [WebcomicTag::webcomic_collection_cloud](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2620)
+- [WebcomicTag::webcomic_collection_cloud](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2597)
 
 ### Filters
 

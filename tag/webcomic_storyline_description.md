@@ -35,7 +35,7 @@ $description = WebcomicTag::webcomic_term_description( 1, 'webcomic42_storyline'
 
 ## Uses
 
-- [WebcomicTag::webcomic_term_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1129)
+- [WebcomicTag::webcomic_term_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1106)
 
 ### Filters
 

@@ -41,7 +41,7 @@ previous_webcomic_link( '<b>%link</b>', '&lt; Previous', true, 42 );
 
 ## Uses
 
-- [WebcomicTag::relative_webcomic_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L685)
+- [WebcomicTag::relative_webcomic_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L672)
 
 ### Filters
 

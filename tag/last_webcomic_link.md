@@ -1,7 +1,7 @@
 Render a link to the last chronological webcomic.
 
 ```php
-<?php last_webcomic_link( $format = '%link',  $link = '',  $in_same_term = false,  $excluded_terms = false,  $taxonomy = 'storyline',  $collection = '' )
+<?php last_webcomic_link( $format = '%link',  $link = '',  $in_same_term = false,  $excluded_terms = false,  $taxonomy = 'storyline',  $collection = '',  $cache = true )
 ```
 
 ## Examples
@@ -45,10 +45,11 @@ last_webcomic_link( '%link', '%large', false, false, '', 'webcomic42' );
 - `mixed` **$excluded_terms** - An array or comma-separated list of excluded term IDs.
 - `string` **$taxonomy** - The taxonomy of the terms specified in the $in_same_term and $excluded_terms arguments. The shorthand 'storyline' or 'character' may be used.
 - `string` **$collection** - The collection to retrieve from. Used when linking outside the loop.
+- `boolean` **$cache** - Whether to use a parameterized URL.
 
 ## Uses
 
-- [WebcomicTag::relative_webcomic_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L685)
+- [WebcomicTag::relative_webcomic_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L672)
 
 ### Filters
 

@@ -41,7 +41,7 @@ the_webcomic_characters( '<div><h2>Characters</h2><figure>', '</figure><figure>'
 
 ## Uses
 
-- [WebcomicTag::get_the_webcomic_term_list](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L883)
+- [WebcomicTag::get_the_webcomic_term_list](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L870)
 
 ### Filters
 

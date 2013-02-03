@@ -25,7 +25,7 @@ webcomic_print_fields( 'cart' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_print_fields](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1389)
+- [WebcomicTag::webcomic_print_fields](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1366)
 
 ### Filters
 

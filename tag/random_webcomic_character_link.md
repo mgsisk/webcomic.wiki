@@ -50,11 +50,12 @@ random_webcomic_character_link( '%link', '%large', 'last', array(), 'webcomic42'
 - `string` **$target** - The target url, one of 'archive', 'first', 'last', or 'random'.
 - `array` **$args** - An array of arguments to pass to get_terms().
 - `string` **$collection** - Collection ID to retrieve characters from.
-- `boolean` **$cache** - Whether to use a parameterized random webcomic character link.
+- `boolean` **$cache** - Whether to use a parameterized webcomic character link.
 
 ## Uses
 
-- [WebcomicTag::relative_webcomic_term_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1047)
+- [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L26)
+- [WebcomicTag::relative_webcomic_term_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1024)
 
 ### Filters
 

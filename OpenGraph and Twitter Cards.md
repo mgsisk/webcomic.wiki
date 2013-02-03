@@ -1,5 +1,0 @@
-Webcomic includes <a href="//ogp.me" target="_blank">OpenGraph</a> and <a href="//dev.twitter.com/docs/cards" target="_blank">Twitter Card</a> support for all Webcomic-related pages. You don't have to do anything to enable this; Webcomic will automatically add appropriate OpenGraph `<meta>` tags to the `<head>` of any page it recognizes as being related to your webcomic. 
-
-## Opting-in for Twitter Cards
-
-Although Webcomic automatically generates the necessary `<meta>` tags for Twitter Cards they won't show up on Twitter unless you opt-in and Twitter approves the integration. This process only needs to be done once for your entire site. Visit <a href="//dev.twitter.com/docs/cards" target="_blank">Participate in Twitter Cards</a> to opt-in. You can find appropriate URL's to use for the **Example Summary Card URL** and **Example Photo Card URL** in the Twitter Settings section of the Help tab on any [[collection settings|Webcomic Collections]] administrative page.

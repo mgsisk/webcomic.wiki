@@ -41,8 +41,8 @@ webcomic_list_transcript_languages( array( 'ordered' => true ) );
 
 ## Uses
 
-- [webcomic_transcripts_open](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L3174)
-- [WebcomicTag::webcomic_list_transcript_terms](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1974)
+- [webcomic_transcripts_open](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L3151)
+- [WebcomicTag::webcomic_list_transcript_terms](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1951)
 
 ### Filters
 
