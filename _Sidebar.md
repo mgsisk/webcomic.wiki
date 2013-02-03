@@ -18,7 +18,7 @@
 	- [[Pages]]
 	- [[Transcripts]]
 	- [[Commerce]]
-- **[[Additional Topics]]**
+- **[[Advanced Topics]]**
 	- [[Widgets]]
 	- [[Themes]]
 	- [[Templates]]
@@ -28,5 +28,7 @@
 - **[[Template Tags and Shortcodes]]**
 - **[[Actions and Filters]]**
 - **[[Odds and Ends]]**
+
 ---
+
 - **[[Webcomic Alternatives]]**
