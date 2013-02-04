@@ -18,11 +18,7 @@ You'll find a couple of new actions on the **Media Library** administrative page
 
 Hovering over any media item that's attached to a post will reveal the new **Detach** action. This will detach the media item from it's parent post, allowing you to assign it to a different post.
 
-Both of these actions are also be available on the **Edit Media** administrative page for individual media items. Images will have a new **Additional Sizes** item that both lists the available sizes and provides a **Regenerate** action, while any attached media will have a new **Attached To** item that details the post the media item is attached to and provides a **Detach** action.
-
-### Special Note: Bulk Actions
-
-If you take a look at the **Bulk Actions** dropdown you may notice a distinct *lack* of Detach or Regenerate options. Bulk actions for both Detach and Regenerate may be available in the future, but <a href="//core.trac.wordpress.org/ticket/16031" target="_blank">a WordPress bug</a> currently prevents Webcomic from adding custom bulk actions.
+Both of these actions are also be available from the bulk actions drop down and on the **Edit Media** administrative page for individual media items. Images will have a new **Additional Sizes** item that both lists the available sizes and provides a **Regenerate** action, while any attached media will have a new **Attached To** item that details the post the media item is attached to and provides a **Detach** action.
 
 ## Webcomic Attacher
 
