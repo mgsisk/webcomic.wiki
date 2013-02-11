@@ -54,8 +54,8 @@ webcomic_dropdown_characters( array( 'collection' => 'webcomic42', 'show_option_
 
 ## Uses
 
-- [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L26)
-- [WebcomicTag::webcomic_dropdown_terms](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2036)
+- [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L25)
+- [WebcomicTag::webcomic_dropdown_terms](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2411)
 
 ### Filters
 

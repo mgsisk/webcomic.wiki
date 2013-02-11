@@ -39,7 +39,7 @@ purchase_webcomic_link( '%link', 'Purchase prints of %title', 42 );
 
 ## Uses
 
-- [WebcomicTag::purchase_webcomic_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L771)
+- [WebcomicTag::purchase_webcomic_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L884)
 
 ### Filters
 

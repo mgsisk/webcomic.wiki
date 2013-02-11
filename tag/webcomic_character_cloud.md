@@ -55,7 +55,8 @@ webcomic_character_cloud( array( 'image' => 'thumbnail' ) );
 
 ## Uses
 
-- [WebcomicTag::webcomic_term_cloud](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2493)
+- [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L25)
+- [WebcomicTag::webcomic_term_cloud](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2868)
 
 ### Filters
 

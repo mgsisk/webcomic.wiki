@@ -34,7 +34,7 @@ webcomic_collection_print_amount( 'original-shipping', ',', '.', 'webcomic42' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_collection_print_amount](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1195)
+- [WebcomicTag::webcomic_collection_print_amount](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1519)
 
 ### Filters
 

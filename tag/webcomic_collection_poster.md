@@ -12,7 +12,7 @@ Render the webcomic poster on a collection archive page.
 webcomic_collection_poster();
 
 // assign the medium size collection poster for collection 42 to a variable for later use
-$poster = WebcomicTag::webcomic_collection_image( 'webcomic42', 'medium' );
+$poster = WebcomicTag::webcomic_collection_image( 'medium', 'webcomic42' );
 ```
 
 ### Shortcode
@@ -32,7 +32,7 @@ $poster = WebcomicTag::webcomic_collection_image( 'webcomic42', 'medium' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_collection_image](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1178)
+- [WebcomicTag::webcomic_collection_image](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1502)
 
 ### Filters
 

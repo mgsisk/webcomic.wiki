@@ -49,4 +49,4 @@ if ( verify_webcomic_role( 'webcomic42', 2 ) ) {
 
 ## Uses
 
-- [WebcomicTag::verify_webcomic_role](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L396)
+- [WebcomicTag::verify_webcomic_role](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L453)

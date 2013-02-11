@@ -2,7 +2,7 @@ Template tags are the building blocks of any WordPress theme; as <a href="//code
 
 > Template tags are used within your blog's [[Templates]] to display information dynamically or otherwise customize your blog, providing the tools to make it as individual and interesting as you are.
 
-They're an essential part of <a href="//wordpress.org/extend/themes" target="_blank">customizing existing themes</a> and <a href="//codex.wordpress.org/Theme_Development" target="_blank">building your own</a>, and Webcomic provides over 70 new template tags covering everything from basic comic display to generating character clouds. Each of the template tags listed here include an explanation of what it does, how it works, and a couple of examples showing how you might use it. Template tags **marked in bold** have a <a href="//codex.wordpress.org/Shortcode" target="_blank">shortcode</a> equivalent.
+They're an essential part of <a href="//wordpress.org/extend/themes" target="_blank">customizing existing themes</a> and <a href="//codex.wordpress.org/Theme_Development" target="_blank">building your own</a>, and Webcomic provides over 80 new template tags covering everything from basic comic display to generating character clouds. Each of the template tags listed here include an explanation of what it does, how it works, and a couple of examples showing how you might use it. Template tags **marked in bold** have a <a href="//codex.wordpress.org/Shortcode" target="_blank">shortcode</a> equivalent.
 
 ## Utility Tags
 
@@ -24,9 +24,11 @@ Much like WordPress' own <a href="//codex.wordpress.org/Conditional_Tags" target
 - [[is_webcomic_archive]]
 - [[is_webcomic_storyline]]
 - [[is_webcomic_character]]
+- [[is_webcomic_crossover]]
 - [[is_a_webcomic]]
 - [[is_a_webcomic_attachment]]
 - [[has_webcomic_attachments]]
+- [[has_webcomic_crossover]]
 - [[has_webcomic_storyline]]
 - [[has_webcomic_character]]
 - [[have_webcomic_transcripts]]
@@ -48,7 +50,8 @@ These template tags are useful for displaying basic webcomic information.
 - **[[last_webcomic_link]]**
 - **[[random_webcomic_link]]**
 - **[[purchase_webcomic_link]]**
-- **[[the_webcomic_collection]]**
+- ~~**[[the_webcomic_collection]]**~~
+- **[[the_webcomic_collections]]**
 - **[[the_webcomic_storylines]]**
 - **[[the_webcomic_characters]]**
 
@@ -72,6 +75,11 @@ These template tags are useful for displaying storyline and character informatio
 - **[[webcomic_character_description]]**
 - **[[webcomic_storyline_cover]]**
 - **[[webcomic_character_avatar]]**
+- **[[webcomic_storyline_crossovers]]**
+- **[[webcomic_character_crossovers]]**
+- **[[webcomic_crossover_title]]**
+- **[[webcomic_crossover_description]]**
+- **[[webcomic_crossover_poster]]**
 
 ## Single Collection Tags
 
@@ -81,6 +89,8 @@ These template tags are useful for displaying collection information.
 - **[[webcomic_collection_description]]**
 - **[[webcomic_collection_poster]]**
 - **[[webcomic_collection_print_amount]]**
+- **[[webcomic_collection_crossovers]]**
+
 
 ## Commerce Tags
 
@@ -99,7 +109,7 @@ These template tags are useful for displaying [[print and donation|Commerce Sett
 These template tags are useful for displaying [[transcript|Transcripts]] information.
 
 - [[webcomic_transcripts_template]]
-- [[webcomic_transcripts_link]]
+- **[[webcomic_transcripts_link]]**
 - [[get_webcomic_transcripts]]
 - [[the_webcomic_transcript_authors]]
 - [[the_webcomic_transcript_languages]]

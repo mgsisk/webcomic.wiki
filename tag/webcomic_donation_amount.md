@@ -33,7 +33,7 @@ webcomic_donation_amount( ',', '.', 'webcomic42' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_donation_amount](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1227)
+- [WebcomicTag::webcomic_donation_amount](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1602)
 
 ### Filters
 

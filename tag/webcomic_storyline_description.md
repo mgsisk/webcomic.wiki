@@ -23,10 +23,7 @@ $description = WebcomicTag::webcomic_term_description( 1, 'webcomic42_storyline'
 
 // render the description of the webcomic storyline with an ID of 1 from collection 42
 [webcomic_storyline_description term="1" collection="webcomic42"]
-## Examples
-
-```php
-<?php
+```
 
 ## Parameters
 
@@ -35,9 +32,8 @@ $description = WebcomicTag::webcomic_term_description( 1, 'webcomic42_storyline'
 
 ## Uses
 
-- [WebcomicTag::webcomic_term_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1106)
+- [WebcomicTag::webcomic_term_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1303)
 
 ### Filters
 
 - [[webcomic_term_description|Actions and Filters#string-webcomic_term_description]]
-- [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L26)

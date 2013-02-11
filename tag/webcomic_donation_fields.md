@@ -21,7 +21,7 @@ webcomic_donation_fields( 'webcomic42' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_donation_fields](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1249)
+- [WebcomicTag::webcomic_donation_fields](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1624)
 
 ### Filters
 

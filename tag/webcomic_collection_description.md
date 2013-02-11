@@ -31,7 +31,7 @@ $description = WebcomicTag::webcomic_collection_description( 'webcomic42' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_collection_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1161)
+- [WebcomicTag::webcomic_collection_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1487)
 
 ### Filters
 

@@ -18,6 +18,19 @@ webcomic_transcripts_link( '%link', '', '', '', 'en' );
 webcomic_transcripts_link( '%link', 'Transcribe Me!', 'Read Transcripts', 'Transcription Disabled', false, 42 );
 ```
 
+### Shortcode
+
+```bbcode
+// render a transcripts link
+[webcomic_transcripts_link];
+
+// render a transcripts link for the language with a slug of 'en'
+[webcomic_transcripts_link language="en"]
+
+// render a transcript lik for webcomic 42 with custom link text
+[webcomic_transcripts_link none="Transcribe Me!" some="Read Transcripts" off="Transcription Disabled" the_post="42"]
+```
+
 ## Parameters
 
 - `string` **$format** - Format string for the link. Should include the %link token, which will be replaced by the actual link.
@@ -29,7 +42,7 @@ webcomic_transcripts_link( '%link', 'Transcribe Me!', 'Read Transcripts', 'Trans
 
 ## Uses
 
-- [WebcomicTag::webcomic_transcripts_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1516)
+- [WebcomicTag::webcomic_transcripts_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1891)
 
 ### Filters
 

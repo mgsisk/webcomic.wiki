@@ -23,4 +23,4 @@ if ( webcomic( 5 ) ) {
 
 ## Uses
 
-- [WebcomicTag::webcomic](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L156)
+- [WebcomicTag::webcomic](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L155)

@@ -33,9 +33,8 @@ $storyline_title = WebcomicTag::webcomic_term_title( 'Storyline: ', 42, 'webcomi
 
 ## Uses
 
-- [WebcomicTag::webcomic_term_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1089)
+- [WebcomicTag::webcomic_term_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1286)
 
 ### Filters
 
 - [[webcomic_term_title|Actions and Filters#string-webcomic_term_title]]
-- [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L26)

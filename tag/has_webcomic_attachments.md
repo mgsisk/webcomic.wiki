@@ -23,4 +23,4 @@ if ( has_webcomic_attachments( 42 ) ) {
 
 ## Uses
 
-- [WebcomicTag::has_webcomic_attachments](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L303)
+- [WebcomicTag::has_webcomic_attachments](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L337)

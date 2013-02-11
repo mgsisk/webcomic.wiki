@@ -26,7 +26,7 @@ if ( 3 === webcomic_count( 42 ) {
 
 ## Uses
 
-- [WebcomicTag::webcomic_count](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L465)
+- [WebcomicTag::webcomic_count](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L522)
 
 ### Filters
 

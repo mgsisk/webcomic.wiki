@@ -49,7 +49,7 @@ random_webcomic_link( '%link', '%large', false, false, '', 'webcomic42', false )
 
 ## Uses
 
-- [WebcomicTag::relative_webcomic_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L672)
+- [WebcomicTag::relative_webcomic_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L785)
 
 ### Filters
 

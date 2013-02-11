@@ -28,4 +28,4 @@ if ( webcomic_prints_available( false, 42 ) {
 
 ## Uses
 
-- [WebcomicTag::webcomic_prints_available](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L344)
+- [WebcomicTag::webcomic_prints_available](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L401)

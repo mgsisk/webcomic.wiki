@@ -23,4 +23,4 @@ if ( webcomic_transcripts_open( 42 ) {
 
 ## Uses
 
-- [WebcomicTag::webcomic_transcripts_open](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L333)
+- [WebcomicTag::webcomic_transcripts_open](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L390)

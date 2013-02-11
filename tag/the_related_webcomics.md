@@ -14,8 +14,8 @@ the_related_webcomics();
 // render an ordered list of up to to ten webcomics related by characters using small images
 the_related_webcomics( '<ol class="related-webcomics"><li>', '</li><li>', '</li></ol>', 'thumbnail', 10, false, true );
 
-// render a comma-separated list of all webcomics related by storyline to the post with an ID of 42
-the_related_webcomics( '<h2>Related Webcomics</h2><p>', ', ', '</p>', '', 0, true, false, 42 );
+// render a comma-separated list of all webcomics related by storyline (excluding crossovers) to the post with an ID of 42
+the_related_webcomics( '<h2>Related Webcomics</h2><p>', ', ', '</p>', '', 0, true, false, false, 42 );
 ```
 
 ### Shortcode
@@ -27,8 +27,8 @@ the_related_webcomics( '<h2>Related Webcomics</h2><p>', ', ', '</p>', '', 0, tru
 // render an ordered list of up to to ten webcomics related by characters using small images
 [the_related_webcomics before="<ol class='related-webcomics'><li>" sep="</li><li>" after="</li></ol>" image="thumbnail" limit="10" storylines="false"]
 
-// render a comma-separated list of all webcomics related by storyline to the post with an ID of 42
-[the_related_webcomics before="<h2>Related Webcomics</h2><p>" sep=", " after="</p>" limit="0" characters="false" the_post="42"]
+// render a comma-separated list of all webcomics related by storyline (excluding crossovers) to the post with an ID of 42
+[the_related_webcomics before="<h2>Related Webcomics</h2><p>" sep=", " after="</p>" limit="0" characters="false" crossovers="false" the_post="42"]
 ```
 
 ## Parameters
@@ -44,4 +44,4 @@ the_related_webcomics( '<h2>Related Webcomics</h2><p>', ', ', '</p>', '', 0, tru
 
 ## Uses
 
-- [WebcomicTag::the_related_webcomics](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L518)
+- [WebcomicTag::the_related_webcomics](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L606)

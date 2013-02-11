@@ -21,4 +21,4 @@ $collections = get_webcomic_collections( true );
 
 ## Uses
 
-- [WebcomicTag::get_webcomic_collections](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L36)
+- [WebcomicTag::get_webcomic_collections](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L35)

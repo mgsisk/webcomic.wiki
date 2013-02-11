@@ -1,3 +1,4 @@
+- **[Home](//github.com/mgsisk/webcomic/wiki)**
 - **[[Getting Started]]**
 	- [[Installing]]
 	- [[Upgrading]]
