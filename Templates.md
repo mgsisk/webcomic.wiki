@@ -61,6 +61,8 @@ Handles the display of dynamically-loaded Webcomic content when using [[Dynamic 
 
 ## Crossovers
 
+Handles the display of crossover storylines and character archives, accessed by using the [[various crossover template tags|Template Tags and Shortcodes]], by adding `/crossover` to the end of a storyline or character archive URL (when pretty permalinks are enabled), or by adding a `crossover` URL parameter to a storyline or character archive URL.
+
 1. `webcomic/crossover-{$taxonomy}-{$term}.php`
 2. `webcomic/crossover-{$taxonomy}.php`
 3. `webcomic/crossover-storyline.php` or `webcomic/crossover-character.php`
@@ -99,7 +101,7 @@ Handles the display of dynamically-loaded Webcomic content when using [[Dynamic 
 13. `single.php`
 14. `index.php`
 
-### Age Restricted
+## Age Restricted
 
 Handles the display of Webcomic content restricted by user age. This template is useful for controlling how warnings and errors are displayed when a user with an indeterminate or inappropriate age attempts to view age-restricted content.
 
@@ -108,7 +110,7 @@ Handles the display of Webcomic content restricted by user age. This template is
 3. `webcomic/restricted.php`
 4. If no restricted age template can be found Webcomic will use the bundled template found at [`-/php/integrate/restricted-age.php`](//github.com/mgsisk/webcomic/blob/master/-/php/integrate/restricted-age.php).
 
-### Role Restricted
+## Role Restricted
 
 Handles the display of Webcomic content restricted by user role. This template is useful for controlling how warnings and errors are displayed when a user with an indeterminate or inappropriate role attempts to view role-restricted content.
 
@@ -125,7 +127,7 @@ Handles the display of webcomic previews in site feeds when feed integration is 
 2. `webcomic/feed.php`
 3. If no feed template can be found Webcomic will use the bundled template found at [`-/php/integrate/feed.php`](//github.com/mgsisk/webcomic/blob/master/-/php/integrate/feed.php)
 
-### Transcripts
+## Transcripts
 
 Handles the display of Webcomic transcripts, similar to <a href="//codex.wordpress.org/Theme_Development#Comments_.28comments.php.29" target="_blank">WordPress' own Comments template</a>. This template is useful for displaying transcripts related to the current webcomic, as wella s providing a transcription form for user-submitted transcripts.
 

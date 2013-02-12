@@ -6,6 +6,10 @@ These settings allow you to change some of the basic information and features re
 
 The name is how the collection appears on your site. This is used just about everywhere, including the administrative page link for the collection.
 
+## Slug
+
+The The "slug" is the URL-friendly version of the name. It is usually all lowercase and contains only letters, numbers, and hyphens.
+
 ## Description
 
 The description is not prominent by default; it may be used in various ways, however. For example, some themes may use the collection description as the `<meta>` description for collection archive pages, which may appear in search engines.
