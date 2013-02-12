@@ -105,7 +105,8 @@ Handles the display of Webcomic content restricted by user age. This template is
 
 1. `webcomic/restricted-age-{$collection}.php`
 2. `webcomic/restricted-age.php`
-3. If no restricted age template can be found Webcomic will use the bundled template found at [`-/php/integrate/restricted-age.php`](//github.com/mgsisk/webcomic/blob/master/-/php/integrate/restricted-age.php).
+3. `webcomic/restricted.php`
+4. If no restricted age template can be found Webcomic will use the bundled template found at [`-/php/integrate/restricted-age.php`](//github.com/mgsisk/webcomic/blob/master/-/php/integrate/restricted-age.php).
 
 ### Role Restricted
 
@@ -113,7 +114,8 @@ Handles the display of Webcomic content restricted by user role. This template i
 
 1. `webcomic/restricted-role-{$collection}.php`
 2. `webcomic/restricted-role.php`
-3. If no restricted role template can be found Webcomic will use the bundled template found at [`-/php/integrate/restricted-role.php`](//github.com/mgsisk/webcomic/blob/master/-/php/integrate/restricted-role.php).
+3. `webcomic/restricted.php`
+4. If no restricted role template can be found Webcomic will use the bundled template found at [`-/php/integrate/restricted-role.php`](//github.com/mgsisk/webcomic/blob/master/-/php/integrate/restricted-role.php).
 
 ## Feeds
 

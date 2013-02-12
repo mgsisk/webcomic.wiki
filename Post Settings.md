@@ -20,4 +20,4 @@ These features are related to more advanced post features, including <a href="//
 
 ## Taxonomies
 
-These features allow you to add or remove additional <a href="//codex.wordpress.org/Taxonomies" target="_blank">**taxonomies**</a> to webcomic posts in the collection. By default only the collection [[storylines]] and [[characters]] are available, but from here you can enable WordPress categories, tags, other Webcomic storylines and characters, and any other registered taxonomy for use with webcomic posts in the collection.
+These features allow you to add or remove additional <a href="//codex.wordpress.org/Taxonomies" target="_blank">**taxonomies**</a> to webcomic posts in the collection. By default only the collection [[storylines]] and [[characters]] are available, but from here you can enable WordPress categories, tags, other Webcomic storylines and characters (great for crossovers), and any other registered taxonomy for use with webcomic posts in the collection.
