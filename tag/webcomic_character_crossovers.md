@@ -36,11 +36,10 @@ webcomic_character_crossovers( '<ol><li>', '</li><li>', '</li></ol>', 'archive',
 - `string` **$before** - Before list.
 - `string` **$sep** - Separate items using this.
 - `string` **$after** - After list.
-- `string` **$target** - Where the term links should point to, one of 'archive', 'first', 'last', or 'random'.
+- `string` **$target** - Where the links should point to, one of 'archive', 'first', 'last', or 'random'.
 - `string` **$image** - Image size to use when displaying crossover collections images for links.
 - `integer` **$character** - character ID to render a crossover list for.
-- `mixed` **$taxonomy** - The collection the character belongs to.
-- `mixed` **$collection** - 
+- `mixed` **$collection** - The collection the character belongs to.
 
 ## Uses
 

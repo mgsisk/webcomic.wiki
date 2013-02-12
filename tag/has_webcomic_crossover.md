@@ -8,27 +8,27 @@ Is the current webcomic a crossover?
 
 ```php
 <?php
-if ( is_webcomic_crossover() ) {
+if ( has_webcomic_crossover() ) {
 	// this webcomic features characters or storylines from any other collection
 }
 
-if ( is_webcomic_crossover( 'webcomic42' ) ) {
+if ( has_webcomic_crossover( 'webcomic42' ) ) {
 	// this webcomic crosses over with storylines or characters from collection 42
 }
 
-if ( is_webcomic_crossover( 'webcomic42_character' ) ) {
+if ( has_webcomic_crossover( 'webcomic42_character' ) ) {
 	// this webcomic features one or more characters from collection 42
 }
 
-if ( is_webcomic_crossover( '', 'ford-prefect' ) {
+if ( has_webcomic_crossover( '', 'ford-prefect' ) {
 	// this webcomic crosses over with a storyline or character from any collection that has the slug ford-prefect
 }
 
-if ( is_webcomic_crossover( 'character', 'ford-prefect' ) {
+if ( has_webcomic_crossover( 'character', 'ford-prefect' ) {
 	// this webcomic features a character from any collection that has the slug ford-prefect
 }
 
-if ( is_webcomic_crossover( 'webcomic42_sotyrline', 'mostly-harmless' ) {
+if ( has_webcomic_crossover( 'webcomic42_sotyrline', 'mostly-harmless' ) {
 	// this webcomic crosses over with the storyline that has the slug mostly-harmless in collection 42
 }
 ```

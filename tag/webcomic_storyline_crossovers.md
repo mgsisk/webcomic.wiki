@@ -36,11 +36,10 @@ webcomic_storyline_crossovers( '<ol><li>', '</li><li>', '</li></ol>', 'archive',
 - `string` **$before** - Before list.
 - `string` **$sep** - Separate items using this.
 - `string` **$after** - After list.
-- `string` **$target** - Where the term links should point to, one of 'archive', 'first', 'last', or 'random'.
+- `string` **$target** - Where the links should point to, one of 'archive', 'first', 'last', or 'random'.
 - `string` **$image** - Image size to use when displaying crossover collections images for links.
 - `integer` **$storyline** - Storyline ID to render a crossover list for.
-- `mixed` **$taxonomy** - The collection the storyline belongs to.
-- `mixed` **$collection** - 
+- `mixed` **$collection** - The collection the storyline belongs to.
 
 ## Uses
 

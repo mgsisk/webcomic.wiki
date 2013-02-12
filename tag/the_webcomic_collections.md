@@ -12,7 +12,7 @@ Return a formatted list of collections related to the current webcomic.
 the_webcomic_collections();
 
 // render an unordered list of collections related to the current webcomic
-the_webcomic_collections( '<ul><li>', '</li><li>', </li></ul>' );
+the_webcomic_collections( '<ul><li>', '</li><li>', '</li></ul>' );
 
 // render links to the first webcomic in each collection related to the current webcomic with a small collection poster
 the_webcomic_collections( '<div><h2>collections</h2><figure>', '</figure><figure>', '</figure></div>', 'first', 'thumbnail' );
