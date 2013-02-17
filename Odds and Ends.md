@@ -11,3 +11,25 @@ Although Webcomic automatically generates the necessary `<meta>` tags for Twitte
 ## Internationalization
 
 Webcomic fully supports <a href="//codex.wordpress.org/I18n_for_WordPress_Developers" target="_blank">WordPress' i18n functions</a> for translation. There aren't any translations available for Webcomic yet, but if you would like to translate Webcomic into your language (or already have) please [let the developer know](//github.com/mgsisk/webcomic/issues) so it can be listed here and included in official releases.
+
+## Parameterized URL's
+
+Webcomic supports a number of parameterized URL's for finding the first, last, or a random Webcomic in a particular (or randomly selected) collection. To get the last webcomic for a randomly selected collection, you can use:
+
+```html
+http://mydomain.com/?last_webcomic
+```
+
+To get the first webcomic in collection 42, you can use:
+
+```html
+http://mydomain.com/?first_webcomic=webcomic42
+```
+
+To get a random webcomic in collection 42 excluding webcomics from the storyline with an ID of 27, you can use:
+
+```html
+http://mydomain.com/?random_webcomic=webcomci42&excluded_terms=27&taxonomy=webcomic42_storyline
+```
+
+These URL's accept a number of parameters, and are also supported for storyline and character links. If you want to get really creative try using [WebcomicTag::get_relative_webcomic_link](//github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L763) and [WebcomicTag::get_relative_webcomic_term_link()](//github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1182) to generate parameterized URL's.
