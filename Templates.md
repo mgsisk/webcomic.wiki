@@ -10,12 +10,10 @@ Webcomic extends [the normal WordPress template hierarchy](//codex.wordpress.org
 
 ## Single Post
 
-1. `webcomic/prints-{$collection}.php`
-2. `webcomic/prints.php`
-3. `single-{$collection}.php`
-4. `webcomic/single.php`
-5. `single.php`
-6. `index.php`
+1. `single-{$collection}.php`
+2. `webcomic/single.php`
+3. `single.php`
+4. `index.php`
 
 ## Prints
 
@@ -129,7 +127,7 @@ Handles the display of webcomic previews in site feeds when feed integration is 
 
 ## Transcripts
 
-Handles the display of Webcomic transcripts, similar to <a href="//codex.wordpress.org/Theme_Development#Comments_.28comments.php.29" target="_blank">WordPress' own Comments template</a>. This template is useful for displaying transcripts related to the current webcomic, as wella s providing a transcription form for user-submitted transcripts.
+Handles the display of Webcomic transcripts, similar to <a href="//codex.wordpress.org/Theme_Development#Comments_.28comments.php.29" target="_blank">WordPress' own Comments template</a>. This template is useful for displaying transcripts related to the current webcomic, as well as providing a transcription form for user-submitted transcripts.
 
 Themes must provide their own transcripts template if they are not using [[integration|Configuring]].
 

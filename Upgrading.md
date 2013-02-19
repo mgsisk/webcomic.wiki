@@ -1,6 +1,6 @@
 WordPress will alert you whenever Webcomic upgrades are available, and can automatically upgrade Webcomic for you. If an upgrade fails for whatever reason you can [[follow the manual installation steps|Installing]] to upgrade Webcomic. New releases will include an **Upgrade Notice** to let you know important changes, and you can follow every change to Webcomic [right here on GitHub](//github.com/mgsisk/webcomic/commits/master).
 
-## Upgrading from Webcomic 1, 2, or 3
+## Upgrading from Webcomic 1, 2, 3
 
 I have a tendency of making drastic changes to Webcomic between major versions. Upgrading to a new major release can be tricky because of this, but the **Upgrade Webcomic** tool (found on the **Tools > Upgrade Webcomic** page after you upgrade to Webcomic 4 from Webcomic 1, 2, or 3) attempts to help by automating as much of the process as possible.
 

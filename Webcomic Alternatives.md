@@ -10,12 +10,12 @@ I believe Webcomic is the best option for publishing your comic online, but mayb
 	</thead>
 	<tfoot>
 		<tr>
-			<td colspan="3"><small>I am in no way affiliated with any of the the alternative publishing options presented here, nor am I familiar enough with any of them to provide support. If you think I've missed a great alternative or should remove a listed alternative for being horribly out of date <a href="mailto:support@webcomic.nu">please contact me</a>.</small></td>
+			<td colspan="3"><small>Alternatives are listed in alphabetical order. I am in no way affiliated with any of the the alternative publishing options presented here, nor am I familiar enough with any of them to provide support. If you think I've missed a great alternative or should remove a listed alternative for being horribly out of date <a href="mailto:support@webcomic.nu">please contact me</a>.</small></td>
 		</tr>
 	</tfoot>
 	<tbody>
 		<tr>
-			<td><a href="http://comicpress.com">ComicPress</a></td>
+			<td><a href="http://comiceasel.com">Comic Easel</a></td>
 			<td><a href="//github.com/mikestone/cartoonist">Cartoonist</a></td>
 			<td><a href="//comicdish.com">Comic Dish</a></td>
 		</tr>
@@ -25,18 +25,18 @@ I believe Webcomic is the best option for publishing your comic online, but mayb
 			<td><a href="//comicfury.com">ComicFury</a></td>
 		</tr>
 		<tr>
-			<td><a href="http://manga-press.jes.gs">Manga+Press</a></td>
+			<td><a href="//github.com/jesgs/mangapress">Manga+Press</a></td>
 			<td><a href="//code.google.com/p/comicaster">Comicaster</a></td>
 			<td><a href="//comicgenesis.com">Comic Genesis</a></td>
 		</tr>
 		<tr>
 			<td><a href="http://stripshow.monkeylaw.org">stripShow</a></td>
-			<td><a href="//github.com/kemayo/simplecomic">SimpleComic</a></td>
+			<td><a href="//github.com/xtine/deadcomicker">DeadComicker</a></td>
 			<td><a href="//rampagenetwork.com">Rampage Network</a></td>
 		</tr>
 		<tr>
 			<td><a href="http://wpcomic.gorillaninja.com">WPComic</a></td>
-			<td><a href="//github.com/xtine/deadcomicker">DeadComicker</a></td>
+			<td><a href="//github.com/kemayo/simplecomic">SimpleComic</a></td>
 			<td><a href="//smackjeeves.com">Smack Jeeves</a></td>
 		</tr>
 	</tbody>
