@@ -23,8 +23,10 @@ Once you're all linked up you can customize the **Tweet Format** used when Webco
 - **%author** - The display name used by the author that published the webcomic.
 - **%site-url** - The URL to your website.
 - **%site-name** - The name of your website.
-- **%storylines** - The names of all storylines the webcomic is a part of, converted to <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>.
-- **%characters** - The names of all characters appearing in the webcomic, converted to <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>.
-- **%collection** - The name of the collection converted to a <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>.
-- **%collection-name** - The unhashed collection name.
+- **%collections** - The names of all collections related to the webcomic (it's own and any crossovers) converted to <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>. Use **%collection** for just the webocmic's own collection or **%xcollections** for just the collections it crosses over with.
+- **%collection-names** - The names of all collections related to the webcomic (it's own and any crossovers). Use **%collection-name** for just the webcomic's own collection or **%xcollection-names** for just the collections it crosses over with.
+- **%storylines** - The names of all storylines the webcomic is a part of, converted to <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>. Use **%!storylines** to exclude crossovers or **%xstorylines** to only include crossovers.
+- **%storyline-names** - The names of all storylines the webcomic is a part of. Use **%!storyline-names** to exclude crossovers or **%xstoryline-names** to only include crossovers.
+- **%characters** - The names of all characters appearing in the webcomic, converted to <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>. Use **%!characters** to exclude crossovers or **%xcharacters** to only include crossovers.
+- **%character-names** - The names of all characters appearing in the webcomic. Use **%!character-names** to exclude crossovers or **%xcharacter-names** to only include crossovers.
 - **%field:the-key** - The value of a webcomic post custom field specified by the custom field key. If your custom field key has spaces in it you should use the format **%field:{The Key}**.
