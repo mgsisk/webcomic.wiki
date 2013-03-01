@@ -1,7 +1,7 @@
 Render a formatted list of collections the current character crosses over with.
 
 ```php
-<?php webcomic_character_crossovers( $before = '',  $sep = ', ',  $after = '',  $target = 'archive',  $image = '',  $character,  $taxonomy,  $collection = '' )
+<?php webcomic_character_crossovers( $before = '',  $sep = ', ',  $after = '',  $target = 'archive',  $image = '',  $character,  $collection = '' )
 ```
 
 ## Examples

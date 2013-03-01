@@ -44,7 +44,7 @@ webcomic_dropdown_transcript_languages( array( 'show_option_all' => '- Languages
 
 ## Uses
 
-- [webcomic_transcripts_open](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L3598)
+- [webcomic_transcripts_open](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L3606)
 - [WebcomicTag::webcomic_dropdown_transcript_terms](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2246)
 
 ### Filters

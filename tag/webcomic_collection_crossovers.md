@@ -36,7 +36,7 @@ webcomic_collection_crossovers( '<ol><li>', '</li><li>', '</li></ol>', 'archive'
 - `string` **$before** - Before list.
 - `string` **$sep** - Separate items using this.
 - `string` **$after** - After list.
-- `string` **$target** - Where the collection links should point to, one of 'archive', 'first', 'last', or 'random'.
+- `string` **$target** - Where the term links should point to, one of 'archive', 'first', 'last', or 'random'.
 - `string` **$image** - Image size to use when displaying crossover collections images for links.
 - `string` **$collection** - The collection to retrieve crossovers for.
 

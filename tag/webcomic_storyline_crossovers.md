@@ -1,7 +1,7 @@
 Render a formatted list of collections the current storyline crosses over with.
 
 ```php
-<?php webcomic_storyline_crossovers( $before = '',  $sep = ', ',  $after = '',  $target = 'archive',  $image = '',  $storyline,  $taxonomy,  $collection = '' )
+<?php webcomic_storyline_crossovers( $before = '',  $sep = ', ',  $after = '',  $target = 'archive',  $image = '',  $storyline,  $collection = '' )
 ```
 
 ## Examples

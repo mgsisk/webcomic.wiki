@@ -62,7 +62,7 @@ webcomic_list_collections( array( 'collection' => 'webcomic42', 'show_descriptio
 ## Uses
 
 - [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L25)
-- [WebcomicTag::webcomic_list_collections](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2719)
+- [WebcomicTag::webcomic_list_collections](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2724)
 
 ### Filters
 
