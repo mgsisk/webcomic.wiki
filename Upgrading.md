@@ -11,7 +11,7 @@ Upgrading from older webcomic managers to Webcomic 4 can be difficult, but the *
 
 <center>[[-/img/upgrading.png]]</center>
 
-Please read the following carefully before you using the Upgrade Webcomic tool:
+Please read the following carefully before using the Upgrade Webcomic tool:
 
 1. Upgrades are not reversible and, once begun, should not be stopped. You should <a href="//codex.wordpress.org/WordPress_Backups" target="_blank">**back up your site**</a> before starting the **irreversible**, **unstoppable** upgrade, or click **Not Interested** to uninstall Webcomic 4.
 2. Webcomic 4 uses <a href="//codex.wordpress.org/Media_Library_screen" target="_blank">the WordPress Media Library</a> for file management. All of your existing webcomic images must be imported into the media library during the upgrade. Existing files will not be moved or deleted; they will be **copied** into the media library. You may want to <a href="//codex.wordpress.org/Settings_Media_Screen" target="_blank">adjust your image size settings</a> prior to upgrading.
