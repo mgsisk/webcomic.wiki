@@ -320,27 +320,35 @@ Filters the HTML returned by `webcomic_term_cloud` and used by `webcomic_storyli
 
 Filters the output of `webcomic_collection_cloud`.
 
-### `string` [webcomic_term_dropdown_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6518)
+### `string` [webcomic_term_dropdown_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6519)
 
 Filters the term titles used by `webcomic_dropdown_storylines` and `webcomic_dropdown_characters`.
 
-### `string` [webcomic_term_list_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6637)
+### `string` [term_dropdown_webcomic_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6519)
+
+Fitlers the webcomic titles used by `webcomic_dropdown_storylines` and `webcomic_dropdown_characters`.
+
+### `string` [webcomic_term_list_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6643)
 
 Filters the term titles used by `webcomic_list_storylines` and `webcomic_list_characters`.
 
-### `string` [webcomic_term_image](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6637)
+### `string` [webcomic_term_image](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6643)
 
 Filters the term images used by `webcomic_list_storylines` and `webcomic_list_characters`.
 
-### `string` [webcomic_term_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6637)
+### `string` [webcomic_term_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6643)
 
 Filters the term titles used by `webcomic_dropdown_transcript_languages`.
 
-### `string` [webcomic_transcript_term_dropdown_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6755)
+### `string` [term_list_webcomic_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6643)
+
+Fitlers the webcomic titles used by `webcomic_list_storylines` and `webcomic_list_characters`.
+
+### `string` [webcomic_transcript_term_dropdown_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6765)
 
 Filters the term titles used by `webcomic_dropdown_transcript_languages`.
 
-### `string` [webcomic_transcript_term_list_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6828)
+### `string` [webcomic_transcript_term_list_title](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L6838)
 
 Filters the term titles used by `webcomic_list_transcript_languages`.
 
