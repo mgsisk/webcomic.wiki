@@ -42,7 +42,7 @@ webcomic_collection_crossovers( '<ol><li>', '</li><li>', '</li></ol>', 'archive'
 
 ## Uses
 
-- [WebcomicTag::webcomic_collection_crossovers](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1549)
+- [WebcomicTag::webcomic_collection_crossovers](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1535)
 
 ### Filters
 

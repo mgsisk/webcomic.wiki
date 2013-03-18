@@ -31,7 +31,7 @@ $crossover_title = WebcomicTag::webcomic_crossover_title( 'Crossover With: ' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_crossover_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1424)
+- [WebcomicTag::webcomic_crossover_description](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1413)
 
 ### Filters
 

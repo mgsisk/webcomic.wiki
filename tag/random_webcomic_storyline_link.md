@@ -54,7 +54,7 @@ random_webcomic_storyline_link( '%link', '%large', 'last', array(), 'webcomic42'
 
 ## Uses
 
-- [WebcomicTag::relative_webcomic_term_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1221)
+- [WebcomicTag::relative_webcomic_term_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1216)
 
 ### Filters
 

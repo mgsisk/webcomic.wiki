@@ -21,4 +21,4 @@ webcomic_transcripts_template( 'webcomic/custom/transcripts.php' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_transcripts_template](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1852)
+- [WebcomicTag::webcomic_transcripts_template](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1799)

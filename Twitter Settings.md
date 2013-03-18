@@ -31,3 +31,7 @@ Once you're all linked up you can customize the **Tweet Format** used when Webco
 - **%character-names** - The names of all characters appearing in the webcomic. Use **%!character-names** to exclude crossovers or **%xcharacter-names** to only include crossovers.
 - **%taxonomy-names** - The names of any taxonomy terms associated with the webcomic. Use **%taxonomy** to rend the terms as <a href="//support.twitter.com/entries/49309-what-are-hashtags-symbols" target="_blank">hash tags</a>. The actual tokens available are based on the collections [[post taxonomy settings|Post Settings]]. For example, to display the tags associated with a webcomic the correct token would be **%post_tag-names**.
 - **%field:{the-key}** - The value of a webcomic post custom field specified by the custom field key. The key must be wrapped in curly braces.
+
+## Upload Media
+
+When **Upload Media** is selected Webcomic will send the first full-size media attachment along with the tweet it publishes. The media attachment will be uploaded to pic.twitter.com and displayed with the tweet.

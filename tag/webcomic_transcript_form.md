@@ -42,7 +42,7 @@ webcomic_transcript_form( array( 'wysiwyg_editor' => true, 'title_submit' => 'Im
 
 ## Uses
 
-- [WebcomicTag::webcomic_transcript_form](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2081)
+- [WebcomicTag::webcomic_transcript_form](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2024)
 
 ### Actions
 

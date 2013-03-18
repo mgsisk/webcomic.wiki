@@ -42,7 +42,7 @@ the_webcomic_collections( '<div><h2>collections</h2><figure>', '</figure><figure
 
 ## Uses
 
-- [WebcomicTag::get_the_webcomic_collection_list](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L977)
+- [WebcomicTag::get_the_webcomic_collection_list](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L972)
 
 ### Filters
 

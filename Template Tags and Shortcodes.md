@@ -2,7 +2,7 @@ Template tags are the building blocks of any WordPress theme; as <a href="//code
 
 > Template tags are used within your blog's [[Templates]] to display information dynamically or otherwise customize your blog, providing the tools to make it as individual and interesting as you are.
 
-They're an essential part of <a href="//wordpress.org/extend/themes" target="_blank">customizing existing themes</a> and <a href="//codex.wordpress.org/Theme_Development" target="_blank">building your own</a>, and Webcomic provides over 80 new template tags covering everything from basic comic display to generating character clouds. Each of the template tags listed here include an explanation of what it does, how it works, and a couple of examples showing how you might use it. Template tags **marked in bold** have a <a href="//codex.wordpress.org/Shortcode" target="_blank">shortcode</a> equivalent.
+They're an essential part of <a href="//wordpress.org/extend/themes" target="_blank">customizing existing themes</a> and <a href="//codex.wordpress.org/Theme_Development" target="_blank">building your own</a>, and Webcomic provides a plethora of new template tags covering everything from basic comic display to generating character clouds. Each of the template tags listed here include an explanation of what it does, how it works, and a couple of examples showing how you might use it. Template tags **marked in bold** have a <a href="//codex.wordpress.org/Shortcode" target="_blank">shortcode</a> equivalent.
 
 ## Utility Tags
 

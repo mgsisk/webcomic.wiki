@@ -49,7 +49,7 @@ first_webcomic_storyline_link( '%link', '&lt;&lt; First Arc', 'last', array(), '
 ## Uses
 
 - [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L25)
-- [WebcomicTag::relative_webcomic_term_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1221)
+- [WebcomicTag::relative_webcomic_term_link](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1216)
 
 ### Filters
 

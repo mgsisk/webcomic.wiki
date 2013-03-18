@@ -1,9 +1,9 @@
-- **[Home](//github.com/mgsisk/webcomic/wiki)**
-- **[[Getting Started]]**
+- [Home](//github.com/mgsisk/webcomic/wiki)
+- [[Getting Started]]
 	- [[Installing]]
 	- [[Upgrading]]
 	- [[Configuring]]
-- **[[Webcomic Collections]]**
+- [[Webcomic Collections]]
 	- [[General Settings]]
 	- [[Transcript Settings]]
 	- [[Commerce Settings]]
@@ -11,7 +11,7 @@
 	- [[Post Settings]]
 	- [[Permalink Settings]]
 	- [[Twitter Settings]]
-- **[[Webcomic Management]]**
+- [[Webcomic Management]]
 	- [[Webcomics]]
 	- [[Media]]
 	- [[Storylines]]
@@ -19,17 +19,18 @@
 	- [[Pages]]
 	- [[Transcripts]]
 	- [[Commerce]]
-- **[[Beyond Management]]**
+- [[Beyond Management]]
 	- [[Widgets]]
 	- [[Themes]]
 	- [[Templates]]
 	- [[Dynamic Navigation]]
 	- [[Touch Gestures]]
 	- [[Keyboard Shortcuts]]
-- **[[Template Tags and Shortcodes]]**
-- **[[Actions and Filters]]**
-- **[[Odds and Ends]]**
+	- [[Webcomic Network]]
+- [[Template Tags and Shortcodes]]
+- [[Actions and Filters]]
+- [[Odds and Ends]]
 
 ---
 
-- **[[Webcomic Alternatives]]**
+- [[Webcomic Alternatives]]

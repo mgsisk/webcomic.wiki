@@ -32,7 +32,7 @@ webcomic_donation_form( 'Support This Webcomic', 'webcomic42' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_donation_form](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1665)
+- [WebcomicTag::webcomic_donation_form](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1640)
 
 ### Filters
 

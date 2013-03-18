@@ -62,9 +62,10 @@ webcomic_list_collections( array( 'collection' => 'webcomic42', 'show_descriptio
 ## Uses
 
 - [WebcomicTag::get_webcomic_collection](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L25)
-- [WebcomicTag::webcomic_list_collections](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2724)
+- [WebcomicTag::webcomic_list_collections](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L2586)
 
 ### Filters
 
 - [[webcomic_collection_list_title|Actions and Filters#string-webcomic_collection_list_title]]
 - [[webcomic_list_collections|Actions and Filters#string-webcomic_list_collections]]
+- [[collection_list_webcomic_title|Actions and Filters#string-collection_list_webcomic_title]]

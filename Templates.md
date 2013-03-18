@@ -77,9 +77,10 @@ Handles the display of crossover storylines and character archives, accessed by 
 ## Collections
 
 1. `archive-{$collection}.php`
-2. `webcomic/archive.php`
-3. `archive.php`
-4. `index.php`
+2. `webcomic/collection.php`
+3. `webcomic/archive.php`
+4. `archive.php`
+5. `index.php`
 
 ## Attachments
 

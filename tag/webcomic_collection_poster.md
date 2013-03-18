@@ -32,7 +32,7 @@ $poster = WebcomicTag::webcomic_collection_image( 'medium', 'webcomic42' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_collection_image](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1502)
+- [WebcomicTag::webcomic_collection_image](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1491)
 
 ### Filters
 

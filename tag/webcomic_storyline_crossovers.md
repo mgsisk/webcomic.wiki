@@ -43,7 +43,7 @@ webcomic_storyline_crossovers( '<ol><li>', '</li><li>', '</li></ol>', 'archive',
 
 ## Uses
 
-- [WebcomicTag::webcomic_term_crossovers](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1364)
+- [WebcomicTag::webcomic_term_crossovers](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1353)
 
 ### Filters
 

@@ -31,7 +31,7 @@ $poster = WebcomicTag::webcomic_crossover_image( 'medium' );
 
 ## Uses
 
-- [WebcomicTag::webcomic_crossover_image](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1445)
+- [WebcomicTag::webcomic_crossover_image](https://github.com/mgsisk/webcomic/blob/master/-/php/tags.php#L1434)
 
 ### Filters
 

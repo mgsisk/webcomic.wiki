@@ -2,6 +2,10 @@ Now that you've [[installed WordPress|Getting Started]] and [[Webcomic|Installin
 
 <center>[[-/img/configuring.png]]</center>
 
+## Network
+
+The Webcomic Network is an optional service provided by <a href="http://webcomic.nu" target="_blank">webcomic.nu</a> to help Webcomic users connect with each other. Click Access the Webcomic Network to go to the [[Webcomic Network]] settings page.
+
 ## Integrate
 
 When enabled, Webcomic will attempt to automatically integrate basic functionality into your site. Integration may not work with certain WordPress themes and plugins, but it is the fastest way to get going with Webcomic. <a href="//wordpress.org/extend/themes" target="_blank">Pick a theme</a>, integrate, and go!
