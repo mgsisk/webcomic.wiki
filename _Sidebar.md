@@ -30,7 +30,4 @@
 - [[Template Tags and Shortcodes]]
 - [[Actions and Filters]]
 - [[Odds and Ends]]
-
----
-
-- [[Webcomic Alternatives]]
+- [[Alternatives]]
