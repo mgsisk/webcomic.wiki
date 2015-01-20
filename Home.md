@@ -14,6 +14,4 @@ I couldn’t have imagined that what started as an offhanded but sincere attempt
 
 ## About the Author
 
-<a href="//twitter.com/mgsisk" target="_blank">Michael Sisk</a> is a designer, developer, and <a href="http://mgsisk.com"target="_blank">creator of things</a> (mostly for the web). Lover of anime, art, design, film, Japan, music, technology, video games, and the written word, Mike spends his days working as a Web Analyst for <a href="//wmich.edu" target="_blank">a midwestern university</a> and much of his free time <a href="//steamcommunity.com/id/mgsisk" target="_blank">setting people on fire</a>.
-
-Mike <a href="//webcomic.nu" target="_blank">created Webcomic</a> in November 2008, released it publicly the following month, and has continued to develop, support, and maintain it largely out of a misguided interest in helping others.
+[Mike](http://mgsisk.com) is an **award-winning designer and developer** from Michigan, USA. He has worked with independent creators, local businesses, educational institutions, non-profit organizations, and Fortune 500 companies, but currently spends his days working as a web analyst for [a midwestern university](http://wmich.edu) and much of his free time [setting people on fire](http://steamcommunity.com/id/mgsisk). He created Webcomic in November 2008, released it publicly the following month, and has continued to develop, support, and maintain it largely out of a misguided interest in helping others.
