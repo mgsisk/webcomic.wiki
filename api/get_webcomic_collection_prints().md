@@ -1,0 +1,14 @@
+> Get collection prints data.
+
+```php
+get_webcomic_collection_prints( mixed $collection = null ) : array
+```
+
+## Parameters
+
+### `mixed` $collection
+Optional collection to get print data for.
+
+## Return
+
+`array`
