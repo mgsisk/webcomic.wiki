@@ -1,7 +1,0 @@
-We've now covered just about everything you need to know about [[installing and configuring Webcomic|Getting Started]], [[working with collections|Webcomic Collections]], and [[managing your webcomics|Webcomic Management]]. If you were just looking for a heads up on the basics of using Webcomic, congratulations! You should have all the tools you need to get going with Webcomic.
-
-There's a lot more to Webcomic than the features we've discussed so far, though. Take the [[feed setting|General Settings]], for example; turning it on automatically adds comic previews to your site feeds. If you want, though, you can [[fully customize how webcomics appear in your feeds with a unique template|Templates]].
-
-Likewise, [[dynamic navigation]] doesn't require using the **[[Integrate|Configuring]]** feature or even [[a Webcomic-ready theme|Themes]], and can also be fully customized with a unique template. [[Touch gestures]] and [[keyboard shortcuts]] can also be fine tuned.
-
-There are several [[widgets]] that can be used to add bits of Webcomic functionality to your site, and if the [[Integrate|Configuring]] doesn't quite cut it you might want to consider [[usig a Webcomic-ready theme or building your own|Themes]]. If your'e not afraid of a little HTML, CSS, and PHP, just about everything in Webcomic can be customized for your own needs.

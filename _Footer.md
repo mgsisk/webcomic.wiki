@@ -1,1 +1,0 @@
-© 2008 – 2017 <a href="https://mgsisk.com/" target="_blank">Michael Sisk</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">some rights reserved</a> | <a href="https://patreon.com/mgsisk" target="_blank">Support Webcomic</a>
